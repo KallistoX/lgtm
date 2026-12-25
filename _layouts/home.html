@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<section class="hero">
+<div>
+<h1>{{ page.heading }}</h1>
+<p class="lead">{{ page.lead }}</p>
+<p><a class="button" href="docs.html">{{ page.button }}</a></p>
+</div>
+<div class="stage">
+{% include finger.svg %}
+{% include shot.html name="phone" alt=page.list_alt width="800" height="1739" %}
+</div>
+</section>
+{% include shot.html name="open" class="wide" alt=page.open_alt width="2000" height="1407" lazy=true %}
+<section class="facts">
+{{ content }}
+</section>

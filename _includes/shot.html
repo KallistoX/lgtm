@@ -1,0 +1,4 @@
+<picture class="shot{% if include.class %} {{ include.class }}{% endif %}">
+<source srcset="{{ '/img/' | append: include.name | append: '-dark.webp' | relative_url }}" media="(prefers-color-scheme: dark)">
+<img src="{{ '/img/' | append: include.name | append: '-light.webp' | relative_url }}" alt="{{ include.alt }}" width="{{ include.width }}" height="{{ include.height }}"{% if include.lazy %} loading="lazy"{% endif %}>
+</picture>

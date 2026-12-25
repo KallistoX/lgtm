@@ -1,0 +1,45 @@
+{%- assign t = site.data.ui[page.lang] -%}
+{%- if page.lang == "de" -%}
+{%- assign root = "/de" -%}{%- assign en = page.url | remove_first: "/de" -%}{%- assign de = page.url -%}{%- assign other = en -%}{%- assign other_lang = "en" -%}
+{%- else -%}
+{%- assign root = "" -%}{%- assign en = page.url -%}{%- assign de = page.url | prepend: "/de" -%}{%- assign other = de -%}{%- assign other_lang = "de" -%}
+{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.lead | default: page.title | escape }}">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="{{ page.url | remove: '.html' | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ en | remove: '.html' | absolute_url }}">
+<link rel="alternate" hreflang="de" href="{{ de | remove: '.html' | absolute_url }}">
+<link rel="icon" href="{{ '/icon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="top">
+<a class="brand" href="{{ root | append: '/' | relative_url }}"><img src="{{ '/icon.svg' | relative_url }}" alt="" width="36" height="36">LGTM</a>
+<nav aria-label="{{ t.pages }}">
+{%- assign help = root | append: "/docs.html" %}
+<a href="{{ help | relative_url }}"{% if page.url == help %} aria-current="page"{% endif %}>{{ t.help }}</a>
+<a href="{{ other | relative_url }}" lang="{{ other_lang }}" hreflang="{{ other_lang }}">{{ t.other }}</a>
+</nav>
+</header>
+<main id="main" class="{{ page.layout }}">
+{{ content }}
+</main>
+<footer>
+<nav aria-label="{{ t.legal }}">
+<a href="{{ help | relative_url }}"{% if page.url == help %} aria-current="page"{% endif %}>{{ t.help }}</a>
+<a href="https://github.com/KallistoX/lgtm/issues">{{ t.issues }}</a>
+{%- for name in site.data.legal %}{% assign url = root | append: "/" | append: name | append: ".html" %}
+<a href="{{ url | relative_url }}"{% if page.url == url %} aria-current="page"{% endif %}>{{ t[name] }}</a>
+{%- endfor %}
+</nav>
+<p>{{ t.independent }}</p>
+</footer>
+</body>
+</html>

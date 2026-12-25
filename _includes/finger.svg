@@ -1,0 +1,10 @@
+<svg class="finger" viewBox="120 100 790 830" aria-hidden="true">
+<g fill="none" stroke-width="55" stroke-linecap="round" stroke-linejoin="round">
+<path class="r1" pathLength="1" d="M169 555V496A343 343 0 0 1 754 252"/>
+<path class="r1" pathLength="1" d="M833 377Q855 434 855 496V599Q855 698 807 762"/>
+<path class="r2" pathLength="1" d="M259 643V496A253 253 0 0 1 765 496V588C765 698 708 742 620 773"/>
+<path class="branch" pathLength="1" d="M349 716V496A163 163 0 0 1 675 496V555C675 709 439 643 439 797"/>
+<path class="main" pathLength="1" d="M439 808V496A73 73 0 0 1 585 496V555"/>
+</g>
+<circle class="commit" cx="439" cy="819" r="81"/>
+</svg>

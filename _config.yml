@@ -1,0 +1,13 @@
+# GitHub Pages builds this folder with its own Jekyll. No theme, no extra plugins.
+title: LGTM
+url: https://lgtm.kallisto-app.de
+baseurl: ""
+theme: null
+kramdown:
+  auto_ids: false # Anchors are written by hand, the same in both languages.
+  toc_levels: 2..2
+defaults:
+  - scope: { path: "" }
+    values: { layout: default, lang: en }
+  - scope: { path: de }
+    values: { lang: de }

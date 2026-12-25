@@ -1,0 +1,55 @@
+---
+title: "Privacy · LGTM"
+---
+# Privacy
+
+LGTM has no account with us, no ads and no tracking. The person responsible is named in the [imprint](imprint.md).
+
+## The app
+
+LGTM loads your pull requests directly from your own Gitea. Your sign-in never passes through a server of ours. The same goes for the content of your pull requests, except for what a notification contains, and that is encrypted.
+
+Your sign-in is stored in the keychain of your iPhone, your settings in the app. The sign-in for merging can only be read after Touch ID or Face ID. Signing out removes the sign-in from your iPhone.
+
+## Notifications
+
+This section only applies if you turn notifications on in LGTM.
+
+Notifications arrive through a server of ours and through Apple. Their content is encrypted, and only your iPhone can read it. Our server stores:
+
+- the identifier Apple uses to reach your device
+- a check value of your delivery address
+- when your iPhone last registered, and on which day the app and the sender last got in touch
+- how many notifications arrived on the last day
+
+It does not store your name, the address of your Gitea or the content of a notification.
+
+**How long:** Turning notifications off in LGTM or signing out deletes this entry right away. If LGTM cannot reach our server at that moment, it tries again the next time you open it. If you turn notifications off in the iOS settings, the entry is also deleted the next time you open LGTM.
+
+**If you delete the app,** the entry stays for now, because iOS does not tell us about it. We learn it from Apple with one of the next notifications and then delete the identifier of your device. The rest follows 90 days after the app last got in touch. If no more notifications come at all, everything is deleted after 180 days.
+
+Encrypted backups keep a deleted entry for up to about four months. If we block a device or a delivery address because of misuse, we keep a check value of it so that the block stays in place.
+
+**Internet addresses:** Our server does not log successful requests. It logs rejected ones, including the internet address, for 14 days to fend off attacks. Addresses that attack the server are blocked and may be reported to CrowdSec, the provider of our protection software. To limit misuse, the server also keeps addresses in memory for about an hour.
+
+The server is run by Hetzner in Helsinki, Finland. Apple delivers the notifications and receives your device identifier for this. Apple’s own [privacy policy](https://www.apple.com/legal/privacy/) applies there.
+
+We process this data to deliver the notifications you turned on (Art. 6(1)(b) GDPR) and to keep the server secure (Art. 6(1)(f) GDPR).
+
+## TestFlight
+
+LGTM comes through Apple’s TestFlight. If LGTM crashes or you send feedback, Apple passes the report on to us. It can contain details about your device and what you wrote, and for invited testers also the name and email address. We only use it to find bugs.
+
+## This website
+
+This website sets no cookies, counts no visitors and loads nothing from other providers. It is hosted on GitHub Pages. GitHub stores the internet addresses of visitors for security, see GitHub’s [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We rely on our interest in a secure website for this (Art. 6(1)(f) GDPR).
+
+## Questions and bugs
+
+If you open an issue on GitHub, everyone can read it. If you write us an email, we use your address and message only to answer you.
+
+## Your rights
+
+You can ask us which data we store about you, and have it corrected or deleted. You can also object to its use or have it restricted, and complain to a data protection authority (Art. 15 to 21 and 77 GDPR). Write to the address in the [imprint](imprint.md). Our server does not know your name. To find your entry, we need details from your iPhone, so deleting it yourself by turning notifications off is easiest.
+
+Last updated: December 25, 2026

@@ -1,0 +1,20 @@
+en:
+  skip: Skip to content
+  pages: Pages
+  legal: Legal and contact
+  help: Help
+  issues: Questions and bugs
+  imprint: Imprint
+  privacy: Privacy
+  other: Deutsch
+  independent: LGTM is an independent project and not an official Gitea app.
+de:
+  skip: Zum Inhalt
+  pages: Seiten
+  legal: Rechtliches und Kontakt
+  help: Hilfe
+  issues: Fragen und Fehler
+  imprint: Impressum
+  privacy: Datenschutz
+  other: English
+  independent: LGTM ist ein eigenes Projekt und keine offizielle App von Gitea.

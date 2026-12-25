@@ -1,0 +1,55 @@
+---
+title: "Datenschutz · LGTM"
+---
+# Datenschutz
+
+LGTM hat kein Konto bei uns, keine Werbung und kein Tracking. Wer verantwortlich ist, steht im [Impressum](imprint.md).
+
+## Die App
+
+LGTM lädt deine Pull Requests direkt von deinem Gitea. Deine Anmeldung läuft nie über einen Server von uns. Der Inhalt deiner Pull Requests auch nicht, außer dem, was in einer Mitteilung steht, und das ist verschlüsselt.
+
+Deine Anmeldung liegt im Schlüsselbund deines iPhones, deine Einstellungen liegen in der App. Die Anmeldung zum Mergen lässt sich nur nach Touch ID oder Face ID lesen. Beim Abmelden wird die Anmeldung vom iPhone gelöscht.
+
+## Mitteilungen
+
+Dieser Abschnitt gilt nur, wenn du in LGTM Mitteilungen einschaltest.
+
+Mitteilungen laufen über einen Server von uns und über Apple. Der Inhalt ist verschlüsselt, nur dein iPhone kann ihn lesen. Unser Server speichert:
+
+- die Kennung, unter der Apple dein Gerät erreicht
+- einen Prüfwert deiner Zustelladresse
+- wann sich dein iPhone zuletzt angemeldet hat und an welchem Tag sich App und Versender zuletzt gemeldet haben
+- wie viele Mitteilungen am letzten Tag angekommen sind
+
+Nicht gespeichert werden dein Name, die Adresse deines Gitea und der Inhalt einer Mitteilung.
+
+**Wie lange:** Schaltest du Mitteilungen in LGTM aus oder meldest du dich ab, wird der Eintrag sofort gelöscht. Erreicht LGTM unseren Server dabei nicht, versucht es das beim nächsten Öffnen noch einmal. Schaltest du Mitteilungen in den iOS-Einstellungen aus, wird der Eintrag ebenfalls beim nächsten Öffnen von LGTM gelöscht.
+
+**Löschst du die App,** bleibt der Eintrag erst einmal stehen, denn iOS sagt uns davon nichts. Das erfahren wir von Apple bei einer der nächsten Mitteilungen und löschen dann die Kennung deines Geräts. Der Rest folgt 90 Tage nach dem letzten Kontakt der App. Kommen gar keine Mitteilungen mehr, wird alles nach 180 Tagen gelöscht.
+
+In verschlüsselten Sicherungen bleibt ein gelöschter Eintrag bis zu etwa vier Monate. Sperren wir ein Gerät oder eine Zustelladresse wegen Missbrauchs, behalten wir einen Prüfwert davon, damit die Sperre bestehen bleibt.
+
+**Internetadressen:** Erfolgreiche Anfragen schreibt unser Server nicht mit. Abgelehnte schreibt er 14 Tage lang mit, samt Internetadresse, um Angriffe abzuwehren. Adressen, die den Server angreifen, werden gesperrt und können an CrowdSec gemeldet werden, den Anbieter unserer Schutzsoftware. Gegen Missbrauch merkt sich der Server Adressen außerdem etwa eine Stunde im Arbeitsspeicher.
+
+Der Server steht bei Hetzner in Helsinki, Finnland. Zugestellt werden die Mitteilungen von Apple, dafür bekommt Apple die Kennung deines Geräts. Dort gilt Apples [Datenschutzrichtlinie](https://www.apple.com/legal/privacy/de-ww/).
+
+Wir verarbeiten diese Daten, um dir die eingeschalteten Mitteilungen zuzustellen (Art. 6 Abs. 1 lit. b DSGVO) und um den Server sicher zu betreiben (Art. 6 Abs. 1 lit. f DSGVO).
+
+## TestFlight
+
+LGTM kommt über TestFlight von Apple. Stürzt LGTM ab oder schickst du Feedback, gibt Apple den Bericht an uns weiter. Darin können Angaben zu deinem Gerät und dein Text stehen, bei eingeladenen Testern auch Name und Mailadresse. Wir nutzen ihn nur, um Fehler zu finden.
+
+## Diese Webseite
+
+Diese Webseite setzt keine Cookies, zählt keine Besucher und lädt nichts von anderen Anbietern. Sie liegt bei GitHub Pages. GitHub speichert zur Sicherheit die Internetadressen der Besucher, siehe GitHubs [Datenschutzerklärung](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement). Grundlage dafür ist unser Interesse an einer sicheren Webseite (Art. 6 Abs. 1 lit. f DSGVO).
+
+## Fragen und Fehler
+
+Ein Issue auf GitHub können alle lesen. Schreibst du uns eine Mail, nutzen wir deine Adresse und deinen Text nur, um dir zu antworten.
+
+## Deine Rechte
+
+Du kannst erfahren, welche Daten wir über dich speichern, und sie berichtigen oder löschen lassen. Du kannst der Nutzung auch widersprechen, sie einschränken lassen und dich bei einer Datenschutzbehörde beschweren (Art. 15 bis 21 und 77 DSGVO). Schreib dafür an die Adresse im [Impressum](imprint.md). Unser Server kennt deinen Namen nicht. Um deinen Eintrag zu finden, brauchen wir Angaben von deinem iPhone. Am einfachsten löschst du ihn selbst, indem du Mitteilungen ausschaltest.
+
+Stand: 25. Dezember 2026
