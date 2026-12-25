@@ -135,7 +135,13 @@ This needs two entries of your own.
 <summary>You cannot merge</summary>
 
 Required checks unknown
-: You do not manage this repository, and LGTM cannot read its rules yet. Until then, merge in Gitea.
+: LGTM could not read the rules of this repository. Refresh the list. If that does not help, merge in Gitea.
+
+You are not allowed to merge here
+: On this branch, Gitea only lets certain people merge. Ask someone who manages the repository.
+
+Protected files unknown
+: Gitea shows these files only to people who manage the repository. You can still merge. If the pull request changes one of them, Gitea refuses and nothing is merged.
 
 Merging is not set up on this server yet.
 : The setup on the server has no entry for merging. Only the person who runs the Gitea can add it, see [Set it up for everyone on the server](#server).

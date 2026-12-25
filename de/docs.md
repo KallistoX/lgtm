@@ -135,7 +135,13 @@ Dafür braucht es zwei eigene Einträge.
 <summary>Du kannst nicht mergen</summary>
 
 Pflicht-Checks unbekannt
-: Du verwaltest dieses Repository nicht, und LGTM kann seine Regeln dann noch nicht lesen. Merge solange in Gitea.
+: LGTM konnte die Regeln dieses Repositorys nicht lesen. Lade die Liste neu. Hilft das nicht, merge in Gitea.
+
+Du darfst hier nicht mergen
+: Bei diesem Branch lässt Gitea nur bestimmte Leute mergen. Frag jemanden, der das Repository verwaltet.
+
+Geschützte Dateien unbekannt
+: Diese Dateien zeigt Gitea nur denen, die das Repository verwalten. Mergen kannst du trotzdem. Ändert der Pull Request eine davon, lehnt Gitea ab, und es wird nichts gemergt.
 
 Auf diesem Server ist das Freigeben noch nicht eingerichtet.
 : In der Einrichtung des Servers fehlt der Eintrag zum Mergen. Ergänzen kann ihn nur, wer das Gitea betreibt, siehe [Für alle auf dem Server einrichten](#server).
