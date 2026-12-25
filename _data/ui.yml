@@ -8,6 +8,7 @@ en:
   privacy: Privacy
   other: Deutsch
   independent: LGTM is an independent project and not an official Gitea app.
+  made_with: It was built with the help of Claude Code, an AI tool by Anthropic.
 de:
   skip: Zum Inhalt
   pages: Seiten
@@ -18,3 +19,4 @@ de:
   privacy: Datenschutz
   other: English
   independent: LGTM ist ein eigenes Projekt und keine offizielle App von Gitea.
+  made_with: Entstanden ist es mit Unterstützung von Claude Code, einem KI-Werkzeug von Anthropic.
