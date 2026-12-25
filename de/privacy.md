@@ -31,7 +31,7 @@ Deine Anmeldung und die Adresse deines Gitea stehen nicht darin. Auch sonst spei
 
 **Löschst du die App,** bleibt der Eintrag erst einmal stehen, denn iOS sagt uns davon nichts. Das erfahren wir von Apple bei einer der nächsten Mitteilungen und löschen dann die Kennung deines Geräts. Der Rest folgt 90 Tage nach dem letzten Kontakt der App. Kommen gar keine Mitteilungen mehr, wird alles nach 180 Tagen gelöscht.
 
-In verschlüsselten Sicherungen bleibt ein gelöschter Eintrag bis zu etwa vier Monate. Sperren wir ein Gerät oder eine Zustelladresse wegen Missbrauchs, behalten wir einen Prüfwert davon, damit die Sperre bestehen bleibt.
+In verschlüsselten Sicherungen bleibt ein gelöschter Eintrag bis zu etwa vier Monate. Müssen wir eine Sicherung zurückspielen, kann er bis dahin wieder aktiv werden. Sperren wir ein Gerät oder eine Zustelladresse wegen Missbrauchs, behalten wir einen Prüfwert davon, damit die Sperre bestehen bleibt.
 
 **Internetadressen:** Erfolgreiche Anfragen schreibt unser Server nicht mit. Abgelehnte schreibt er 14 Tage lang mit, samt Internetadresse, um Angriffe abzuwehren. Adressen, die den Server angreifen, werden gesperrt und können an CrowdSec gemeldet werden, den Anbieter unserer Schutzsoftware. Gegen Missbrauch merkt sich der Server Adressen außerdem etwa eine Stunde im Arbeitsspeicher.
 

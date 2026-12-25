@@ -31,7 +31,7 @@ They contain neither your sign-in nor the address of your Gitea. Our server does
 
 **If you delete the app,** the entry stays for now, because iOS does not tell us about it. We learn it from Apple with one of the next notifications and then delete the identifier of your device. The rest follows 90 days after the app last got in touch. If no more notifications come at all, everything is deleted after 180 days.
 
-Encrypted backups keep a deleted entry for up to about four months. If we block a device or a delivery address because of misuse, we keep a check value of it so that the block stays in place.
+Encrypted backups keep a deleted entry for up to about four months. If we have to restore a backup, the entry can become active again. If we block a device or a delivery address because of misuse, we keep a check value of it so that the block stays in place.
 
 **Internet addresses:** Our server does not log successful requests. It logs rejected ones, including the internet address, for 14 days to fend off attacks. Addresses that attack the server are blocked and may be reported to CrowdSec, the provider of our protection software. To limit misuse, the server also keeps addresses in memory for about an hour.
 
