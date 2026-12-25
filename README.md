@@ -11,4 +11,4 @@ LGTM is in testing and available by invitation through TestFlight. You need your
 
 Not here yet. For now this repository holds the website (branch `gh-pages`) and the issues. The code of the app is planned to follow under the AGPL-3.0.
 
-LGTM is an independent project and not an official Gitea app.
+LGTM is an independent project and not an official Gitea app. It was built with the help of [Claude Code](https://claude.com/claude-code), an AI tool by Anthropic.
