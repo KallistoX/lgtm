@@ -11,7 +11,7 @@ LGTM loads your pull requests directly from your own Gitea. Your sign-in never p
 
 Your sign-in is stored in the keychain of your iPhone, your settings in the app. The sign-in for merging can only be read after Touch ID or Face ID. Signing out removes the sign-in from your iPhone.
 
-## Notifications
+## Notifications {#notifications}
 
 This section only applies if you turn notifications on in LGTM.
 

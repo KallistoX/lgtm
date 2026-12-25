@@ -69,6 +69,51 @@ You create two entries in Gitea, one for reading and one for merging. This way, 
 
 Client IDs are not secret. You can give them to everyone who wants to use LGTM with this Gitea.
 
+## Merging {#merging}
+
+The first time you merge, Gitea asks you once whether LGTM may do that. After that, Touch ID or Face ID is enough, each time.
+
+If you only want to look at pull requests, turn off “Merge on this device” in the settings.
+
+## Choose what you see {#repos}
+
+For each repository, you choose under **Settings > Repos**:
+
+- **“All PRs”**
+- **“Only what concerns me”:** pull requests that you opened, that are assigned to you, that you or your team should review, or that you have already reviewed. Repositories in which you are not allowed to merge start like this.
+- **“Hidden”:** The repository does not appear anywhere and is not loaded.
+
+You find repositories there that have open pull requests or that you have already changed.
+
+## Pull requests that merge automatically {#automatic}
+
+Does a bot or another service merge some of your pull requests by itself? Then choose the label it uses under **Settings > Automatic**. These pull requests are collapsed under “Automatic” in the list, as long as nothing has failed.
+
+LGTM does not merge anything by itself because of this. You can choose from the labels on open pull requests.
+
+## Notifications {#notifications}
+
+LGTM can tell you when a pull request is waiting for you. You turn this on under **Settings > Notifications**. A small program next to your Gitea sends the notifications, the [sender](#sender). It is not available yet.
+
+Once it is running, you choose there what you want to hear about. For each reason you can also set:
+
+- **“Delay”:** If it is settled by then, you get no notification.
+- **“Labels”:** only pull requests with certain labels, or all except those.
+
+You set sound, quiet hours and the preview on the Lock Screen in the iOS settings.
+
+### What a notification says {#privacy}
+
+Notifications are encrypted on their way to your iPhone. On the Lock Screen, everyone can read them. Under “Privacy” you choose how much they say, from “Neutral” to “Everything”. More about this in the [privacy policy](privacy.md#notifications).
+
+### Set up the sender {#sender}
+
+The sender looks for news in your Gitea and tells your iPhone. It is not available yet. The guide will be here as soon as it is.
+
+- **“Share setup code”:** The sender needs this code to reach your iPhone. Treat it like a password: Anyone who has it can send notifications to your iPhone and see the names of your repositories.
+- **“Create a new setup code”:** Do this if someone else has seen the code. The old one stops working right away, and your sender needs the new one.
+- **“Send a test notification”:** shows whether notifications reach your iPhone, even without a sender.
+
 ## If something does not work {#problems}
 
 What is happening? Inside you find the messages LGTM shows, and what helps.

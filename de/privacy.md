@@ -11,7 +11,7 @@ LGTM lädt deine Pull Requests direkt von deinem Gitea. Deine Anmeldung läuft n
 
 Deine Anmeldung liegt im Schlüsselbund deines iPhones, deine Einstellungen liegen in der App. Die Anmeldung zum Mergen lässt sich nur nach Touch ID oder Face ID lesen. Beim Abmelden wird die Anmeldung vom iPhone gelöscht.
 
-## Mitteilungen
+## Mitteilungen {#notifications}
 
 Dieser Abschnitt gilt nur, wenn du in LGTM Mitteilungen einschaltest.
 

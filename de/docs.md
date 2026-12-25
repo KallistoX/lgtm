@@ -69,6 +69,51 @@ Du legst in Gitea zwei Einträge an, einen zum Lesen und einen zum Mergen. So ka
 
 Client-IDs sind nicht geheim. Du kannst sie allen geben, die sich an diesem Gitea mit LGTM anmelden wollen.
 
+## Freigeben {#merging}
+
+Beim ersten Mal fragt dich Gitea einmal, ob LGTM mergen darf. Danach reicht Touch ID oder Face ID, jedes Mal.
+
+Willst du Pull Requests nur ansehen, schalte in den Einstellungen „Freigeben auf diesem Gerät“ aus.
+
+## Auswählen, was du siehst {#repos}
+
+Unter **Einstellungen > Repos** wählst du für jedes Repository:
+
+- **„Alle PRs“**
+- **„Nur was mich betrifft“:** Pull Requests, die du geöffnet hast, die dir zugewiesen sind, die du oder dein Team prüfen soll oder die du schon geprüft hast. So fangen Repositories an, in denen du nicht mergen darfst.
+- **„Ausgeblendet“:** Das Repository fehlt überall und wird nicht geladen.
+
+Dort stehen Repositories mit offenen Pull Requests und alle, bei denen du schon etwas umgestellt hast.
+
+## Pull Requests, die von selbst laufen {#automatic}
+
+Mergt bei dir ein Bot oder ein anderer Dienst manche Pull Requests von selbst? Dann wähle unter **Einstellungen > Läuft von selbst** das Label, das er benutzt. Diese Pull Requests stehen in der Liste eingeklappt unter „Läuft von selbst“, solange nichts rot ist.
+
+LGTM mergt dadurch nichts von selbst. Zur Auswahl stehen die Labels an offenen Pull Requests.
+
+## Mitteilungen {#notifications}
+
+LGTM kann dir Bescheid geben, wenn ein Pull Request auf dich wartet. Das schaltest du unter **Einstellungen > Mitteilungen** ein. Die Mitteilungen schickt ein kleines Programm neben deinem Gitea, der [Versender](#sender). Es ist noch nicht verfügbar.
+
+Läuft er, wählst du dort, wovon du hören willst. Zu jedem Anlass kannst du außerdem einstellen:
+
+- **„Verzögerung“:** Hat sich die Sache bis dahin erledigt, kommt keine Mitteilung.
+- **„Labels“:** nur Pull Requests mit bestimmten Labels oder alle außer diesen.
+
+Ton, Ruhezeiten und die Vorschau auf dem Sperrbildschirm stellst du in den iOS-Einstellungen ein.
+
+### Was in einer Mitteilung steht {#privacy}
+
+Mitteilungen sind auf dem Weg zu deinem iPhone verschlüsselt. Auf dem Sperrbildschirm kann sie jeder lesen. Unter „Datenschutz“ wählst du, wie viel darin steht, von „Neutral“ bis „Alles“. Mehr dazu in der [Datenschutzerklärung](privacy.md#notifications).
+
+### Den Versender einrichten {#sender}
+
+Der Versender schaut in deinem Gitea nach Neuem und gibt deinem iPhone Bescheid. Er ist noch nicht verfügbar. Sobald es ihn gibt, steht hier die Anleitung.
+
+- **„Einrichtungscode teilen“:** Diesen Code braucht der Versender, um dein iPhone zu erreichen. Behandle ihn wie ein Passwort: Wer ihn hat, kann deinem iPhone Mitteilungen schicken und die Namen deiner Repositories sehen.
+- **„Neuen Einrichtungscode erzeugen“:** wenn jemand anderes den Code gesehen hat. Der alte gilt dann sofort nicht mehr, und dein Versender braucht den neuen.
+- **„Testnachricht schicken“:** zeigt, ob Mitteilungen auf deinem iPhone ankommen, auch ohne Versender.
+
 ## Wenn etwas nicht klappt {#problems}
 
 Was passiert gerade? Darin findest du die Meldungen von LGTM und was hilft.
