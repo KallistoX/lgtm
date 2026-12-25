@@ -83,18 +83,23 @@ th { color: var(--soft); font-weight: 600; }
 td:first-child { font-weight: 600; }
 th:last-child, td:last-child { padding-right: 0; }
 
-/* Entries that open. The messages of the app stand in a row, so their lines collapse into one. */
-details { margin: 0 0 1.3rem; border: solid var(--line); border-width: 1px 0; }
-details + details { margin-top: calc(-1.3rem - 1px); }
-summary { position: relative; padding: .7rem 0 .7rem 1.4rem; font-weight: 600; list-style: none; cursor: pointer; }
+/* Entries that open */
+details { margin: 0 0 .75rem; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+summary { position: relative; padding: .8rem 2.6rem .8rem 1.15rem; list-style: none; cursor: pointer; }
 summary::-webkit-details-marker { display: none; }
 /* Own arrow: every browser gives its built-in one a different width. */
-summary::before { content: ""; position: absolute; left: .15rem; top: 1.3rem; width: .45rem; height: .45rem; border: solid var(--soft); border-width: 2px 2px 0 0; transform: rotate(45deg); }
-[open] > summary::before { top: 1.15rem; transform: rotate(135deg); }
+summary::after { content: ""; position: absolute; right: 1.25rem; top: 1.35rem; width: .5rem; height: .5rem; border: solid var(--soft); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+[open] > summary::after { top: 1.6rem; transform: rotate(225deg); }
 summary:hover { color: var(--accent); }
-summary:focus-visible { outline-offset: -3px; }
-details > :not(summary) { margin-left: 1.4rem; }
-details > :last-child { margin-bottom: 1rem; }
+summary:focus-visible { outline-offset: -3px; border-radius: 12px; }
+details > :not(summary) { margin-left: 1.15rem; margin-right: 1.15rem; }
+summary { font-weight: 600; }
+[open] > summary { border-bottom: 1px solid var(--line); }
+details > summary + * { margin-top: 1rem; }
+/* What the app says, and what helps */
+.says dt { font-weight: 600; }
+.says dd { margin: .2rem 0 1.25rem; color: var(--soft); }
+.says dd p { margin: .6rem 0 0; }
 
 /* Screenshots come without rounded corners */
 .shot { display: block; max-width: 20rem; margin: 1.5rem 0 1.7rem; }

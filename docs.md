@@ -71,123 +71,96 @@ Client IDs are not secret. You can give them to everyone who wants to use LGTM w
 
 ## If something does not work {#problems}
 
-Tap the message that LGTM shows you.
-
-### Reaching your Gitea
+What is happening? Inside you find the messages LGTM shows, and what helps.
 
 <details markdown="1">
-<summary>This is not a server address. …</summary>
+<summary>LGTM cannot reach your Gitea</summary>
 
-Enter only the name of the server, with a port if needed. Addresses with `http://` and subfolders do not work.
+Gitea cannot be reached. Is the VPN on?
+: Check the address. Some servers can only be reached at home or over a VPN.
+
+  If your Gitea uses a certificate you issued yourself, your iPhone has to trust it. A browser lets you skip the warning, LGTM does not.
+
+LGTM has no network access.
+: Check that your iPhone is online. If your Gitea is at home, allow LGTM to access the local network in the iOS settings.
+
+This is not a server address.
+: Enter only the name of the server, with a port if needed. Addresses with `http://` and subfolders do not work.
+
+Gitea responded with …
+: Usually there is no Gitea at this address, or another sign-in sits in front of it. LGTM needs to reach Gitea directly.
+{: .says}
+
 </details>
 <details markdown="1">
-<summary>Gitea cannot be reached. Is the VPN on?</summary>
+<summary>You cannot sign in</summary>
 
-Check the address. Some servers can only be reached at home or over a VPN.
+Automatic does not work here.
+: This Gitea is older than version 28, or its “Gitea App” entry is turned off. From version 28 on, [use your own client IDs](#client-ids).
 
-If your Gitea uses a certificate you issued yourself, your iPhone has to trust it. A browser lets you skip the warning, LGTM does not.
+You are not signed in. If you saw an error in the window, it came from Gitea.
+: The window closed before you gave your permission. Tap “Sign in” again.
+
+This Gitea does not allow apps to sign in.
+: Sign-in over OAuth2 is turned off, or a firewall or another sign-in in front of the Gitea stops LGTM. Only the person who runs the Gitea can change that.
+
+Another app already uses “…” with different permissions.
+: This only happens with Gitea 28.0. [Use your own client IDs](#client-ids), then the other app stays signed in. Or [revoke](#revoke) the entry, which signs the other app out.
+
+  If you only see this when merging, sign out of LGTM first to choose again.
+
+The setup on this server has an error.
+: Only the person who runs the Gitea can fix this, see [Set it up for everyone on the server](#server). If you only see it when merging, the client ID for merging is wrong.
+{: .says}
+
 </details>
 <details markdown="1">
-<summary>LGTM has no network access. …</summary>
+<summary>LGTM does not accept your client IDs</summary>
 
-Check that your iPhone is online. If your Gitea is at home, allow LGTM to access the local network in the iOS settings.
+This Gitea does not know this client ID.
+: Copy the client ID from Gitea again. Also check the address of the server.
+
+“Confidential Client” is turned on for this entry.
+: Click “Edit” next to the entry in Gitea, clear the checkbox and save.
+
+This entry is missing the address http://127.0.0.1.
+: Add it in Gitea under “Redirect URIs”, without a port and with nothing after it. `localhost` does not work.
+
+This needs two entries of your own.
+: You pasted the same client ID twice, or one that comes with Gitea. Those are marked “Locked” in Gitea.
+{: .says}
+
 </details>
 <details markdown="1">
-<summary>Gitea responded with …</summary>
+<summary>You cannot merge</summary>
 
-Usually there is no Gitea at this address, or another sign-in sits in front of it. LGTM needs to reach Gitea directly.
-</details>
+Required checks unknown
+: You do not manage this repository, and LGTM cannot read its rules yet. Until then, merge in Gitea.
 
-### Signing in
+Merging is not set up on this server yet.
+: The setup on the server has no entry for merging. Only the person who runs the Gitea can add it, see [Set it up for everyone on the server](#server).
 
-<details markdown="1">
-<summary>Automatic does not work here.</summary>
+This Gitea does not offer the entry “git-credential-oauth”.
+: Reading works, but the entry for merging is turned off. Sign out of LGTM and [use your own client IDs](#client-ids).
 
-This Gitea is older than version 28, or its “Gitea App” entry is turned off. From version 28 on, [use your own client IDs](#client-ids).
-</details>
-<details markdown="1">
-<summary>This Gitea does not allow apps to sign in. …</summary>
+The permission to merge no longer matches what LGTM needs, perhaps because of another app.
+: Another program changed the permissions of the entry. Nothing was merged. Merge again and give your permission in Gitea again.
+{: .says}
 
-Sign-in over OAuth2 is turned off, or a firewall or another sign-in in front of the Gitea stops LGTM. Only the person who runs the Gitea can change that.
-</details>
-<details markdown="1">
-<summary>Another app already uses “…” with different permissions. …</summary>
-
-This only happens with Gitea 28.0. You have two ways out:
-
-- [Use your own client IDs](#client-ids). The other app stays signed in.
-- [Revoke](#revoke) the entry. This signs the other app out.
-
-If you only see this when merging, sign out of LGTM first to choose again.
 </details>
 <details markdown="1">
-<summary>The setup on this server has an error.</summary>
+<summary>You have to sign in or agree again</summary>
 
-Only the person who runs the Gitea can fix this, see [Set it up for everyone on the server](#server). If you only see it when merging, the client ID for merging is wrong.
-</details>
-<details markdown="1">
-<summary>You are not signed in. If you saw an error in the window, it came from Gitea.</summary>
+Please sign in again.
+: The sign-in was revoked or has expired. It usually expires if you do not open LGTM for about 30 days.
 
-The window closed before you gave your permission. Tap “Sign in” again.
-</details>
-<details markdown="1">
-<summary>Please sign in again.</summary>
-
-The sign-in was revoked or has expired. It usually expires if you do not open LGTM for about 30 days.
-</details>
-<details markdown="1">
-<summary>This sign-in can do more than LGTM asked for, …<br>This sign-in is missing a permission, …</summary>
-
-Another program changed the permissions of the entry. Sign in again. If it keeps happening, [use your own client IDs](#client-ids).
-</details>
-
-### Your own client IDs
-
-<details markdown="1">
-<summary>This Gitea does not know this client ID.</summary>
-
-Copy the client ID from Gitea again. Also check the address of the server.
-</details>
-<details markdown="1">
-<summary>“Confidential Client” is turned on for this entry.</summary>
-
-Click “Edit” next to the entry in Gitea, clear the checkbox and save.
-</details>
-<details markdown="1">
-<summary>This entry is missing the address http://127.0.0.1.</summary>
-
-Add it in Gitea under “Redirect URIs”, without a port and with nothing after it. `localhost` does not work.
-</details>
-<details markdown="1">
-<summary>This needs two entries of your own.</summary>
-
-You pasted the same client ID twice, or one that comes with Gitea. Those are marked “Locked” in Gitea.
-</details>
-
-### Merging
-
-<details markdown="1">
-<summary>Required checks unknown</summary>
-
-You do not manage this repository, and LGTM cannot read its rules yet. Until then, merge in Gitea.
-</details>
-<details markdown="1">
-<summary>Merging is not set up on this server yet.</summary>
-
-The setup on the server has no entry for merging. Only the person who runs the Gitea can add it, see [Set it up for everyone on the server](#server).
-</details>
-<details markdown="1">
-<summary>This Gitea does not offer the entry “git-credential-oauth”. …</summary>
-
-Reading works, but the entry for merging is turned off. Sign out of LGTM and [use your own client IDs](#client-ids).
-</details>
-<details markdown="1">
-<summary>The permission to merge no longer matches what LGTM needs, …</summary>
-
-Another program changed the permissions of the entry. Nothing was merged. Merge again and give your permission in Gitea again.
-</details>
+This sign-in can do more than LGTM asked for, perhaps because of another app.
+This sign-in is missing a permission, perhaps because another app changed it.
+: Sign in again. If it keeps happening, [use your own client IDs](#client-ids).
+{: .says}
 
 Gitea asks again whether LGTM may merge? This is fine. It happens if you have not merged anything for about 30 days or have set up Touch ID or Face ID again.
+</details>
 
 ## Revoke access {#revoke}
 

@@ -9,7 +9,7 @@ open_alt: Die Liste der Pull Requests neben einem geöffneten, auf einem aufgekl
 ---
 ## Was du brauchst
 
-Ein eigenes Gitea ab Version 28 und iOS 27.1. LGTM ist noch in der Testphase und kommt über TestFlight. In der App kannst du dir auch ohne Anmeldung ein Beispiel ansehen.
+iOS 27.1 oder neuer und ein eigenes Gitea ab Version 28. LGTM ist noch in der Testphase und kommt über TestFlight. In der App kannst du dir auch ohne Anmeldung ein Beispiel ansehen.
 
 ## Wohin deine Daten gehen
 

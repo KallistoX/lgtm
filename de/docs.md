@@ -71,123 +71,96 @@ Client-IDs sind nicht geheim. Du kannst sie allen geben, die sich an diesem Gite
 
 ## Wenn etwas nicht klappt {#problems}
 
-Tippe auf die Meldung, die LGTM dir zeigt.
-
-### Gitea erreichen
+Was passiert gerade? Darin findest du die Meldungen von LGTM und was hilft.
 
 <details markdown="1">
-<summary>Das ist keine Server-Adresse. …</summary>
+<summary>LGTM erreicht dein Gitea nicht</summary>
 
-Gib nur den Namen des Servers ein, bei Bedarf mit Port. Adressen mit `http://` und Unterordner gehen nicht.
+Gitea ist nicht erreichbar. Ist das VPN an?
+: Prüfe die Adresse. Manche Server erreichst du nur zu Hause oder über ein VPN.
+
+  Hat dein Gitea ein selbst ausgestelltes Zertifikat, muss dein iPhone ihm vertrauen. Im Browser kannst du die Warnung wegtippen, in LGTM nicht.
+
+LGTM kommt nicht ins Netz.
+: Prüfe, ob dein iPhone Netz hat. Steht dein Gitea bei dir zu Hause, erlaube LGTM in den iOS-Einstellungen den Zugriff auf das lokale Netzwerk.
+
+Das ist keine Server-Adresse.
+: Gib nur den Namen des Servers ein, bei Bedarf mit Port. Adressen mit `http://` und Unterordner gehen nicht.
+
+Gitea antwortet mit …
+: Meist ist unter der Adresse kein Gitea, oder davor sitzt noch eine andere Anmeldung. LGTM braucht den direkten Weg zu Gitea.
+{: .says}
+
 </details>
 <details markdown="1">
-<summary>Gitea ist nicht erreichbar. Ist das VPN an?</summary>
+<summary>Du kannst dich nicht anmelden</summary>
 
-Prüfe die Adresse. Manche Server erreichst du nur zu Hause oder über ein VPN.
+Automatisch geht hier nicht.
+: Dieses Gitea ist älter als Version 28, oder sein Eintrag „Gitea App“ ist abgeschaltet. Ab Version 28 helfen [eigene Client-IDs](#client-ids).
 
-Hat dein Gitea ein selbst ausgestelltes Zertifikat, muss dein iPhone ihm vertrauen. Im Browser kannst du die Warnung wegtippen, in LGTM nicht.
+Du bist nicht angemeldet. Stand im Fenster ein Fehler, kam er von Gitea.
+: Das Fenster ging zu, bevor du zugestimmt hast. Tippe noch einmal auf „Anmelden“.
+
+Dieses Gitea lässt Anmeldungen von Apps nicht zu.
+: Die Anmeldung über OAuth2 ist abgeschaltet, oder eine Firewall oder eine weitere Anmeldung vor dem Gitea hält LGTM auf. Ändern kann das nur, wer das Gitea betreibt.
+
+Eine andere App nutzt „…“ schon mit anderen Rechten.
+: Das kommt nur bei Gitea 28.0 vor. [Nimm eigene Client-IDs](#client-ids), dann bleibt die andere App angemeldet. Oder [widerrufe](#revoke) den Eintrag, dann ist sie abgemeldet.
+
+  Kommt der Satz erst beim Mergen, melde dich zuerst in LGTM ab, dann kannst du neu wählen.
+
+Die Einrichtung auf diesem Server hat einen Fehler.
+: Das kann nur beheben, wer das Gitea betreibt, siehe [Für alle auf dem Server einrichten](#server). Kommt der Satz erst beim Mergen, stimmt die Client-ID zum Mergen nicht.
+{: .says}
+
 </details>
 <details markdown="1">
-<summary>LGTM kommt nicht ins Netz. …</summary>
+<summary>LGTM nimmt deine Client-IDs nicht an</summary>
 
-Prüfe, ob dein iPhone Netz hat. Steht dein Gitea bei dir zu Hause, erlaube LGTM in den iOS-Einstellungen den Zugriff auf das lokale Netzwerk.
+Diese Client-ID kennt das Gitea nicht.
+: Kopiere die Client-ID noch einmal aus Gitea. Prüfe auch, ob die Adresse des Servers stimmt.
+
+Bei diesem Eintrag ist „Vertraulicher Client“ (Confidential Client) an.
+: Öffne den Eintrag in Gitea mit „Bearbeiten“, nimm den Haken weg und speichere.
+
+Bei diesem Eintrag fehlt die Adresse http://127.0.0.1.
+: Trag sie in Gitea unter „URIs für die Weiterleitung“ ein, ohne Port und ohne etwas dahinter. `localhost` geht nicht.
+
+Dafür braucht es zwei eigene Einträge.
+: Du hast zweimal dieselbe Client-ID eingesetzt oder eine, die Gitea mitbringt. Die mitgebrachten sind in Gitea mit „Gesperrt“ markiert.
+{: .says}
+
 </details>
 <details markdown="1">
-<summary>Gitea antwortet mit …</summary>
+<summary>Du kannst nicht mergen</summary>
 
-Meist ist unter der Adresse kein Gitea, oder davor sitzt noch eine andere Anmeldung. LGTM braucht den direkten Weg zu Gitea.
-</details>
+Pflicht-Checks unbekannt
+: Du verwaltest dieses Repository nicht, und LGTM kann seine Regeln dann noch nicht lesen. Merge solange in Gitea.
 
-### Anmelden
+Auf diesem Server ist das Freigeben noch nicht eingerichtet.
+: In der Einrichtung des Servers fehlt der Eintrag zum Mergen. Ergänzen kann ihn nur, wer das Gitea betreibt, siehe [Für alle auf dem Server einrichten](#server).
 
-<details markdown="1">
-<summary>Automatisch geht hier nicht.</summary>
+Dieses Gitea kennt den Eintrag „git-credential-oauth“ nicht.
+: Lesen geht, aber der Eintrag zum Mergen ist abgeschaltet. Melde dich in LGTM ab und [nimm eigene Client-IDs](#client-ids).
 
-Dieses Gitea ist älter als Version 28, oder sein Eintrag „Gitea App“ ist abgeschaltet. Ab Version 28 helfen [eigene Client-IDs](#client-ids).
-</details>
-<details markdown="1">
-<summary>Dieses Gitea lässt Anmeldungen von Apps nicht zu. …</summary>
+Die Zustimmung zum Freigeben passt nicht mehr zu dem, was LGTM braucht, vielleicht wegen einer anderen App.
+: Ein anderes Programm hat die Rechte des Eintrags geändert. Es wurde nichts gemergt. Merge noch einmal und stimme in Gitea neu zu.
+{: .says}
 
-Die Anmeldung über OAuth2 ist abgeschaltet, oder eine Firewall oder eine weitere Anmeldung vor dem Gitea hält LGTM auf. Ändern kann das nur, wer das Gitea betreibt.
-</details>
-<details markdown="1">
-<summary>Eine andere App nutzt „…“ schon mit anderen Rechten. …</summary>
-
-Das kommt nur bei Gitea 28.0 vor. Es gibt zwei Auswege:
-
-- [Nimm eigene Client-IDs](#client-ids). Die andere App bleibt angemeldet.
-- [Widerrufe](#revoke) den Eintrag. Die andere App ist danach abgemeldet.
-
-Kommt der Satz erst beim Mergen, melde dich zuerst in LGTM ab, dann kannst du neu wählen.
 </details>
 <details markdown="1">
-<summary>Die Einrichtung auf diesem Server hat einen Fehler.</summary>
+<summary>Du sollst dich neu anmelden oder neu zustimmen</summary>
 
-Das kann nur beheben, wer das Gitea betreibt, siehe [Für alle auf dem Server einrichten](#server). Kommt der Satz erst beim Mergen, stimmt die Client-ID zum Mergen nicht.
-</details>
-<details markdown="1">
-<summary>Du bist nicht angemeldet. Stand im Fenster ein Fehler, kam er von Gitea.</summary>
+Bitte neu anmelden.
+: Die Anmeldung wurde widerrufen oder ist abgelaufen. Von selbst läuft sie meist ab, wenn du LGTM etwa 30 Tage nicht öffnest.
 
-Das Fenster ging zu, bevor du zugestimmt hast. Tippe noch einmal auf „Anmelden“.
-</details>
-<details markdown="1">
-<summary>Bitte neu anmelden.</summary>
-
-Die Anmeldung wurde widerrufen oder ist abgelaufen. Von selbst läuft sie meist ab, wenn du LGTM etwa 30 Tage nicht öffnest.
-</details>
-<details markdown="1">
-<summary>Diese Anmeldung darf mehr, als LGTM verlangt hat, …<br>Dieser Anmeldung fehlt ein Recht, …</summary>
-
-Ein anderes Programm hat die Rechte des Eintrags geändert. Melde dich neu an. Passiert es öfter, [nimm eigene Client-IDs](#client-ids).
-</details>
-
-### Eigene Client-IDs
-
-<details markdown="1">
-<summary>Diese Client-ID kennt das Gitea nicht.</summary>
-
-Kopiere die Client-ID noch einmal aus Gitea. Prüfe auch, ob die Adresse des Servers stimmt.
-</details>
-<details markdown="1">
-<summary>Bei diesem Eintrag ist „Vertraulicher Client“ (Confidential Client) an.</summary>
-
-Öffne den Eintrag in Gitea mit „Bearbeiten“, nimm den Haken weg und speichere.
-</details>
-<details markdown="1">
-<summary>Bei diesem Eintrag fehlt die Adresse http://127.0.0.1.</summary>
-
-Trag sie in Gitea unter „URIs für die Weiterleitung“ ein, ohne Port und ohne etwas dahinter. `localhost` geht nicht.
-</details>
-<details markdown="1">
-<summary>Dafür braucht es zwei eigene Einträge.</summary>
-
-Du hast zweimal dieselbe Client-ID eingesetzt oder eine, die Gitea mitbringt. Die mitgebrachten sind in Gitea mit „Gesperrt“ markiert.
-</details>
-
-### Mergen
-
-<details markdown="1">
-<summary>Pflicht-Checks unbekannt</summary>
-
-Du verwaltest dieses Repository nicht, und LGTM kann seine Regeln dann noch nicht lesen. Merge solange in Gitea.
-</details>
-<details markdown="1">
-<summary>Auf diesem Server ist das Freigeben noch nicht eingerichtet.</summary>
-
-In der Einrichtung des Servers fehlt der Eintrag zum Mergen. Ergänzen kann ihn nur, wer das Gitea betreibt, siehe [Für alle auf dem Server einrichten](#server).
-</details>
-<details markdown="1">
-<summary>Dieses Gitea kennt den Eintrag „git-credential-oauth“ nicht. …</summary>
-
-Lesen geht, aber der Eintrag zum Mergen ist abgeschaltet. Melde dich in LGTM ab und [nimm eigene Client-IDs](#client-ids).
-</details>
-<details markdown="1">
-<summary>Die Zustimmung zum Freigeben passt nicht mehr zu dem, was LGTM braucht, …</summary>
-
-Ein anderes Programm hat die Rechte des Eintrags geändert. Es wurde nichts gemergt. Merge noch einmal und stimme in Gitea neu zu.
-</details>
+Diese Anmeldung darf mehr, als LGTM verlangt hat, vielleicht wegen einer anderen App.
+Dieser Anmeldung fehlt ein Recht, vielleicht hat eine andere App es geändert.
+: Melde dich neu an. Passiert es öfter, [nimm eigene Client-IDs](#client-ids).
+{: .says}
 
 Gitea fragt noch einmal, ob LGTM mergen darf? Das ist in Ordnung. Es passiert, wenn du etwa 30 Tage nichts gemergt oder Touch ID oder Face ID neu eingerichtet hast.
+</details>
 
 ## Zugriff widerrufen {#revoke}
 

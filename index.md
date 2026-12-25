@@ -9,7 +9,7 @@ open_alt: The list of pull requests next to an open one, on an unfolded iPhone
 ---
 ## What you need
 
-Your own Gitea, version 28 or later, and iOS 27.1. LGTM is still being tested and comes through TestFlight. You can look at sample data in the app without signing in.
+iOS 27.1 or later and your own Gitea, version 28 or later. LGTM is still being tested and comes through TestFlight. You can look at sample data in the app without signing in.
 
 ## Where your data goes
 
