@@ -21,10 +21,13 @@ Notifications arrive through a server of ours and through Apple. Their content i
 - a check value of your delivery address
 - when your iPhone last registered, and on which day the app and the sender last got in touch
 - how many notifications arrived on the last day
+- your notification settings and the state of the sender, both encrypted, we cannot read them
 
-It does not store your name, the address of your Gitea or the content of a notification.
+The sender is the program you run yourself. Your settings include names of repos and labels, the state of the sender includes your account name and the labels in your Gitea. Only someone with your setup code can read them. Their length is always the same, so we cannot even tell how many repos you have.
 
-**How long:** Turning notifications off in LGTM or signing out deletes this entry right away. If LGTM cannot reach our server at that moment, it tries again the next time you open it. If you turn notifications off in the iOS settings, the entry is also deleted the next time you open LGTM.
+They contain neither your sign-in nor the address of your Gitea. Our server does not store that address or the content of a notification anywhere else either.
+
+**How long:** Turning notifications off in LGTM or signing out deletes this entry and everything in it right away. If LGTM cannot reach our server at that moment, it tries again the next time you open it. If you turn notifications off in the iOS settings, the entry is also deleted the next time you open LGTM. A new setup code replaces the old entry.
 
 **If you delete the app,** the entry stays for now, because iOS does not tell us about it. We learn it from Apple with one of the next notifications and then delete the identifier of your device. The rest follows 90 days after the app last got in touch. If no more notifications come at all, everything is deleted after 180 days.
 

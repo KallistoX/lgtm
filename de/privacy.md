@@ -21,10 +21,13 @@ Mitteilungen laufen über einen Server von uns und über Apple. Der Inhalt ist v
 - einen Prüfwert deiner Zustelladresse
 - wann sich dein iPhone zuletzt angemeldet hat und an welchem Tag sich App und Versender zuletzt gemeldet haben
 - wie viele Mitteilungen am letzten Tag angekommen sind
+- deine Einstellungen für Mitteilungen und den Stand des Versenders, beides verschlüsselt, wir können es nicht lesen
 
-Nicht gespeichert werden dein Name, die Adresse deines Gitea und der Inhalt einer Mitteilung.
+Der Versender ist das Programm, das du selbst betreibst. Zu deinen Einstellungen gehören auch Namen von Repos und Labels, zum Stand des Versenders auch der Name deines Kontos und die Labels in deinem Gitea. Lesen kann beides nur, wer deinen Einrichtungscode hat. Es ist immer gleich lang, wir sehen also nicht einmal, wie viele Repos du hast.
 
-**Wie lange:** Schaltest du Mitteilungen in LGTM aus oder meldest du dich ab, wird der Eintrag sofort gelöscht. Erreicht LGTM unseren Server dabei nicht, versucht es das beim nächsten Öffnen noch einmal. Schaltest du Mitteilungen in den iOS-Einstellungen aus, wird der Eintrag ebenfalls beim nächsten Öffnen von LGTM gelöscht.
+Deine Anmeldung und die Adresse deines Gitea stehen nicht darin. Auch sonst speichert unser Server weder diese Adresse noch den Inhalt einer Mitteilung.
+
+**Wie lange:** Schaltest du Mitteilungen in LGTM aus oder meldest du dich ab, wird der Eintrag mit allem, was dazugehört, sofort gelöscht. Erreicht LGTM unseren Server dabei nicht, versucht es das beim nächsten Öffnen noch einmal. Schaltest du Mitteilungen in den iOS-Einstellungen aus, wird der Eintrag ebenfalls beim nächsten Öffnen von LGTM gelöscht. Ein neuer Einrichtungscode ersetzt den alten Eintrag.
 
 **Löschst du die App,** bleibt der Eintrag erst einmal stehen, denn iOS sagt uns davon nichts. Das erfahren wir von Apple bei einer der nächsten Mitteilungen und löschen dann die Kennung deines Geräts. Der Rest folgt 90 Tage nach dem letzten Kontakt der App. Kommen gar keine Mitteilungen mehr, wird alles nach 180 Tagen gelöscht.
 
