@@ -48,7 +48,7 @@ You create two entries in Gitea, one for reading and one for merging. This way, 
 
 1. In Gitea, click your picture at the top right, then **Settings > Applications**.
 
-   If you manage the Gitea, take **Site Administration > Integrations > Applications** instead. The entries then belong to no single account.
+   If you manage the Gitea, take **Site Administration > Integrations > Applications** from the same menu instead. The entries then belong to no single account.
 
 2. Open “Create a new OAuth2 Application” and fill it in like this:
 
@@ -236,9 +236,9 @@ If you run the Gitea, you can store the client IDs on the server. Then nobody ha
    }
    ```
 
-3. Put it in the folder `public/.well-known/`, in the usual Docker image `/data/gitea/public/.well-known/`. Create the folder if it does not exist.
+3. Put it on the server, in the usual Docker image in the folder `/data/gitea/public/.well-known/` inside the container. Create the folder if it does not exist.
 
-   With another setup, `public` belongs inside the folder Gitea shows as “Custom File Root Path” under **Site Administration > Configuration > Summary**.
+   With another setup, look up the right place in Gitea: click your picture at the top right, then **Site Administration > Configuration > Summary**. “Custom File Root Path” shows a folder, and `public/.well-known/` belongs inside it. You cannot change anything there.
 
 4. Open `https://your-gitea.example.com/.well-known/lgtm.json` in a browser. If you see the content, everything is ready. Gitea does not need a restart.
 

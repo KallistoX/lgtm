@@ -48,7 +48,7 @@ Du legst in Gitea zwei Einträge an, einen zum Lesen und einen zum Mergen. So ka
 
 1. Klick in Gitea oben rechts auf dein Bild, dann **Einstellungen > Anwendungen**.
 
-   Verwaltest du das Gitea, nimm stattdessen **Administration > Integrationen > Anwendungen**. Die Einträge gehören dann keinem einzelnen Konto.
+   Verwaltest du das Gitea, nimm im selben Menü stattdessen **Administration > Integrationen > Anwendungen**. Die Einträge gehören dann keinem einzelnen Konto.
 
 2. Klapp „Neue OAuth2 Anwendung erstellen“ auf und füll es so aus:
 
@@ -236,9 +236,9 @@ Betreibst du das Gitea, kannst du die Client-IDs auf dem Server hinterlegen. Dan
    }
    ```
 
-3. Leg sie im Ordner `public/.well-known/` ab, im üblichen Docker-Image `/data/gitea/public/.well-known/`. Fehlt der Ordner, leg ihn an.
+3. Leg sie auf dem Server ab, im üblichen Docker-Image im Ordner `/data/gitea/public/.well-known/` im Container. Fehlt der Ordner, leg ihn an.
 
-   Sonst gehört `public` in den Ordner, den Gitea unter **Administration > Konfiguration > Übersicht** als „Benutzerdefinierter Root Pfad“ nennt.
+   Läuft Gitea anders, sieh dort nach, wo sie hingehört: Klick oben rechts auf dein Bild, dann **Administration > Konfiguration > Übersicht**. Bei „Benutzerdefinierter Root Pfad“ steht ein Ordner, und dort hinein gehört `public/.well-known/`. Einstellen kannst du da nichts.
 
 4. Öffne `https://dein-gitea.example.com/.well-known/lgtm.json` im Browser. Siehst du den Inhalt, ist alles bereit. Einen Neustart braucht Gitea nicht.
 
