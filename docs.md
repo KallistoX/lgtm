@@ -93,7 +93,7 @@ LGTM does not merge anything by itself because of this. You can choose from the 
 
 ## Notifications {#notifications}
 
-LGTM can tell you when a pull request is waiting for you. You turn this on under **Settings > Notifications**. A small program next to your Gitea sends the notifications, the [sender](#sender). It is not available yet.
+LGTM can tell you when a pull request is waiting for you. You turn this on under **Settings > Notifications**. A small program next to your Gitea sends the notifications, the [sender](#sender). You run it yourself.
 
 Once it is running, you choose there what you want to hear about. For each reason you can also set:
 
@@ -108,7 +108,13 @@ Notifications are encrypted on their way to your iPhone. On the Lock Screen, eve
 
 ### Set up the sender {#sender}
 
-The sender looks for news in your Gitea and tells your iPhone. It is not available yet. The guide will be here as soon as it is.
+The sender looks for news in your Gitea and tells your iPhone. You run it yourself, on a machine with Docker or Podman that can reach your Gitea. It can only read there, and it opens no port.
+
+1. Turn on notifications in LGTM, open **Sender** right there, and tap “Share setup code”.
+2. Follow the [guide on GitHub](https://github.com/KallistoX/lgtm-notifier#set-up). It takes you through the access to Gitea and the start. If you use a coding agent, there is also a text you can give it.
+3. Within a minute, a notification tells you that everything is ready.
+
+The buttons under **Sender**:
 
 - **“Share setup code”:** The sender needs this code to reach your iPhone. Treat it like a password: Anyone who has it can send notifications to your iPhone and see the names of your repositories.
 - **“Create a new setup code”:** Do this if someone else has seen the code. The old one stops working right away, and your sender needs the new one.

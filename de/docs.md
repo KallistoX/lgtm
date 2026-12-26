@@ -93,7 +93,7 @@ LGTM mergt dadurch nichts von selbst. Zur Auswahl stehen die Labels an offenen P
 
 ## Mitteilungen {#notifications}
 
-LGTM kann dir Bescheid geben, wenn ein Pull Request auf dich wartet. Das schaltest du unter **Einstellungen > Mitteilungen** ein. Die Mitteilungen schickt ein kleines Programm neben deinem Gitea, der [Versender](#sender). Es ist noch nicht verfügbar.
+LGTM kann dir Bescheid geben, wenn ein Pull Request auf dich wartet. Das schaltest du unter **Einstellungen > Mitteilungen** ein. Die Mitteilungen schickt ein kleines Programm neben deinem Gitea, der [Versender](#sender). Du betreibst es selbst.
 
 Läuft er, wählst du dort, wovon du hören willst. Zu jedem Anlass kannst du außerdem einstellen:
 
@@ -108,7 +108,13 @@ Mitteilungen sind auf dem Weg zu deinem iPhone verschlüsselt. Auf dem Sperrbild
 
 ### Den Versender einrichten {#sender}
 
-Der Versender schaut in deinem Gitea nach Neuem und gibt deinem iPhone Bescheid. Er ist noch nicht verfügbar. Sobald es ihn gibt, steht hier die Anleitung.
+Der Versender schaut in deinem Gitea nach Neuem und gibt deinem iPhone Bescheid. Du betreibst ihn selbst, auf einem Rechner mit Docker oder Podman, der dein Gitea erreicht. Er darf dort nur lesen und öffnet keinen Port.
+
+1. Schalte in LGTM die Mitteilungen ein, öffne gleich dort **Versender** und tippe auf „Einrichtungscode teilen“.
+2. Folge der [Anleitung auf GitHub](https://github.com/KallistoX/lgtm-notifier#set-up), sie ist auf Englisch. Sie führt dich durch den Zugang zu Gitea und den Start. Benutzt du einen Coding-Agenten, findest du dort auch einen Text für ihn.
+3. Innerhalb einer Minute sagt dir eine Mitteilung, dass alles bereit ist.
+
+Die Tasten unter **Versender**:
 
 - **„Einrichtungscode teilen“:** Diesen Code braucht der Versender, um dein iPhone zu erreichen. Behandle ihn wie ein Passwort: Wer ihn hat, kann deinem iPhone Mitteilungen schicken und die Namen deiner Repositories sehen.
 - **„Neuen Einrichtungscode erzeugen“:** wenn jemand anderes den Code gesehen hat. Der alte gilt dann sofort nicht mehr, und dein Versender braucht den neuen.
