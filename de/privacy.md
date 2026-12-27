@@ -25,6 +25,8 @@ Mitteilungen laufen über einen Server von uns und über Apple. Der Inhalt ist v
 
 Der Versender ist das Programm, das du selbst betreibst. Zu deinen Einstellungen gehören auch Namen von Repos und Labels, zum Stand des Versenders auch der Name deines Kontos und die Labels in deinem Gitea. Lesen kann beides nur, wer deinen Einrichtungscode hat. Es ist immer gleich lang, wir sehen also nicht einmal, wie viele Repos du hast.
 
+**Koppeln per QR-Code:** Koppelst du den Versender, indem du seinen Code scannst, läuft dein Einrichtungscode einmal über unseren Server. Er ist verschlüsselt, nur dein Versender kann ihn lesen. Er liegt nur im Arbeitsspeicher und ist nach spätestens etwa 10 Minuten weg. Das Bild der Kamera bleibt auf deinem iPhone.
+
 Deine Anmeldung und die Adresse deines Gitea stehen nicht darin. Auch sonst speichert unser Server weder diese Adresse noch den Inhalt einer Mitteilung.
 
 **Wie lange:** Schaltest du Mitteilungen in LGTM aus oder meldest du dich ab, wird der Eintrag mit allem, was dazugehört, sofort gelöscht. Erreicht LGTM unseren Server dabei nicht, versucht es das beim nächsten Öffnen noch einmal. Schaltest du Mitteilungen in den iOS-Einstellungen aus, wird der Eintrag ebenfalls beim nächsten Öffnen von LGTM gelöscht. Ein neuer Einrichtungscode ersetzt den alten Eintrag.
@@ -55,4 +57,4 @@ Ein Issue auf GitHub können alle lesen. Schreibst du uns eine Mail, nutzen wir 
 
 Du kannst erfahren, welche Daten wir über dich speichern, und sie berichtigen oder löschen lassen. Du kannst der Nutzung auch widersprechen, sie einschränken lassen und dich bei einer Datenschutzbehörde beschweren (Art. 15 bis 21 und 77 DSGVO). Schreib dafür an die Adresse im [Impressum](imprint.md). Unser Server kennt deinen Namen nicht. Um deinen Eintrag zu finden, brauchen wir Angaben von deinem iPhone. Am einfachsten löschst du ihn selbst, indem du Mitteilungen ausschaltest.
 
-Stand: 25. Dezember 2026
+Stand: 27. Dezember 2026

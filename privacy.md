@@ -25,6 +25,8 @@ Notifications arrive through a server of ours and through Apple. Their content i
 
 The sender is the program you run yourself. Your settings include names of repos and labels, the state of the sender includes your account name and the labels in your Gitea. Only someone with your setup code can read them. Their length is always the same, so we cannot even tell how many repos you have.
 
+**Pairing by QR code:** If you pair the sender by scanning its code, your setup code passes through our server once. It is encrypted, and only your sender can read it. It is only kept in memory and is gone after about 10 minutes at most. The camera picture stays on your iPhone.
+
 They contain neither your sign-in nor the address of your Gitea. Our server does not store that address or the content of a notification anywhere else either.
 
 **How long:** Turning notifications off in LGTM or signing out deletes this entry and everything in it right away. If LGTM cannot reach our server at that moment, it tries again the next time you open it. If you turn notifications off in the iOS settings, the entry is also deleted the next time you open LGTM. A new setup code replaces the old entry.
@@ -55,4 +57,4 @@ If you open an issue on GitHub, everyone can read it. If you write us an email, 
 
 You can ask us which data we store about you, and have it corrected or deleted. You can also object to its use or have it restricted, and complain to a data protection authority (Art. 15 to 21 and 77 GDPR). Write to the address in the [imprint](imprint.md). Our server does not know your name. To find your entry, we need details from your iPhone, so deleting it yourself by turning notifications off is easiest.
 
-Last updated: December 25, 2026
+Last updated: December 27, 2026
