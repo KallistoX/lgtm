@@ -7,7 +7,7 @@ LGTM hat kein Konto bei uns, keine Werbung und kein Tracking. Wer verantwortlich
 
 ## Die App
 
-LGTM lädt deine Pull Requests, Repos und Issues direkt von deinem Gitea. Deine Anmeldung läuft nie über einen Server von uns. Ihr Inhalt auch nicht, außer dem, was in einer Mitteilung steht, und das ist verschlüsselt.
+LGTM lädt deine Pull Requests, Repos, Issues und Boards direkt von deinem Gitea. Deine Anmeldung läuft nie über einen Server von uns. Ihr Inhalt auch nicht, außer dem, was in einer Mitteilung steht, und das ist verschlüsselt.
 
 Deine Anmeldung liegt im Schlüsselbund deines iPhones, deine Einstellungen liegen in der App. Die Anmeldung zum Mergen lässt sich nur nach Touch ID oder Face ID lesen. Beim Abmelden wird die Anmeldung vom iPhone gelöscht.
 
