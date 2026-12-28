@@ -106,7 +106,10 @@ Boards, die einer Person oder einer Organisation gehören, erscheinen nicht.
 
 ## Issues und Boards bearbeiten {#editing}
 
-- **Kästchen anhaken:** Tippe im Text eines Issues oder eines offenen Pull Requests auf ein Kästchen, zum Beispiel in der Übersicht von Renovate, damit daraus ein Pull Request wird. Noch ein Tipp nimmt den Haken wieder weg. Den übrigen Text kann LGTM nicht ändern.
+- **Issue anlegen:** Öffne das Repository und tippe auf das Plus. Nur der Titel muss sein. Labels, Board und Spalte kannst du gleich mit auswählen. Das Issue kommt in dieser Spalte ganz nach unten. Soll es auf kein Board, wähle „Keins“.
+- **Text formatieren:** Gitea verwendet Markdown. Schreibst du an der Beschreibung, setzt eine Leiste über der Tastatur Kästchen, Listen, Überschriften, Fettes und Code. Die Zeichen dafür musst du also nicht kennen. Den fertigen Text siehst du, wenn du das Issue öffnest.
+- **Issue schließen:** Halte es gedrückt und wähle „Issue schließen“, oder öffne es und tippe auf die drei Punkte. Seine Karte bleibt in ihrer Spalte, außer das Board ist in Gitea so eingestellt, dass es sie verschiebt (ab Version 29). An derselben Stelle steht danach „Wieder öffnen“. Pull Requests schließt LGTM nicht.
+- **Kästchen anhaken:** Tippe im Text eines Issues oder eines offenen Pull Requests auf ein Kästchen, zum Beispiel in der Übersicht von Renovate, damit daraus ein Pull Request wird. Noch ein Tipp nimmt den Haken wieder weg. Den übrigen Text und den Titel kann LGTM nicht ändern.
 - **Karten verschieben:** Halte eine Karte gedrückt und zieh sie an ihren Platz, auch zwischen zwei andere oder in eine andere Spalte. Eine Linie zeigt, wo sie landet. Siehst du nur eine Spalte, lass die Karte auf dem Namen einer anderen los, dann kommt sie dort ganz nach oben. Hältst du sie nur gedrückt, öffnet sich ein Menü mit „Spalte“, „Ganz nach oben“, „Eins höher“, „Eins tiefer“ und „Ganz nach unten“. In einer langen Spalte geht ein genauer Platz nur nahe am Anfang oder am Ende, für jeweils etwa zehn Karten. Weiter innen bleibt die Karte liegen, und aus einer anderen Spalte kommt sie ganz nach oben.
 - **Labels ändern:** Halte ein Issue gedrückt und wähle „Labels“, oder öffne es und tippe auf die drei Punkte. Labels legst du in Gitea an. Die einer Organisation erscheinen nicht. An Pull Requests ändert LGTM keine Labels, denn dort können sie etwas auslösen, zum Beispiel einen Merge.
 
@@ -255,7 +258,7 @@ Die Zustimmung zum Freigeben passt nicht mehr zu dem, was LGTM braucht, vielleic
 <details markdown="1">
 <summary>Du kannst ein Issue oder ein Board nicht ändern</summary>
 
-Beim Tippen auf ein Kästchen passiert nichts, oder an einer Karte öffnet sich kein Menü? Dann ist das Repository archiviert oder „Issues und Boards bearbeiten“ in den Einstellungen aus. Kästchen bleiben auch, wie sie sind, wenn der Pull Request schon geschlossen oder dein Gitea zu alt ist.
+Beim Tippen auf ein Kästchen passiert nichts, an einer Karte öffnet sich kein Menü, oder das Plus fehlt? Dann ist das Repository archiviert oder „Issues und Boards bearbeiten“ in den Einstellungen aus. Das Plus fehlt auch, wenn Issues für das Repository in Gitea ausgeschaltet sind. Kästchen bleiben auch, wie sie sind, wenn der Pull Request schon geschlossen oder dein Gitea zu alt ist.
 
 Das geht erst ab Gitea 28.1.
 Dafür ist dieses Gitea zu alt.
@@ -278,6 +281,21 @@ Es ist mittendrin abgebrochen. Die Reihenfolge der Karten kann jetzt anders sein
 
 Dieses Label gibt es nicht mehr.
 : Jemand hat es in Gitea gelöscht. LGTM lädt die Labels neu.
+
+Dieses Board gibt es nicht mehr.
+: Jemand hat es gelöscht, während du geschrieben hast. Angelegt wurde nichts. Wähle ein anderes Board, dein Text ist noch da.
+
+Angelegt, aber nicht vollständig
+: Das Issue ist in Gitea, leg es also nicht noch einmal an. LGTM sagt, was fehlt. Labels und Boards gibt es nur für Leute, die in das Repository schreiben dürfen. Stimmt nur die Spalte nicht, verschieb die Karte.
+
+Die Verbindung ist abgebrochen. Dein Text ist noch da, versuch es bitte noch einmal.
+: LGTM sieht zuerst nach, ob das Issue doch angekommen ist. Selten braucht Gitea länger als das, dann gibt es das Issue zweimal.
+
+Der erste Versuch kam doch an, als #…. Was du seitdem geändert hast, steht noch hier.
+: Das Issue gibt es mit deinem früheren Text. Brich ab, oder tippe noch einmal auf „Anlegen“, wenn du ein zweites willst.
+
+Es hängt von einem Issue ab, das noch offen ist.
+: Schließ zuerst das andere. Welches das ist, siehst du in Gitea.
 {: .says}
 
 </details>

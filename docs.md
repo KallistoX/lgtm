@@ -106,7 +106,10 @@ Boards that belong to a person or an organization do not appear.
 
 ## Editing issues and boards {#editing}
 
-- **Ticking checkboxes:** Tap a checkbox in the text of an issue or an open pull request, for example in Renovate’s overview so that it opens a pull request. Tap again to take the tick away. LGTM cannot change the rest of the text.
+- **Creating an issue:** Open the repository and tap the plus. Only the title is required. You can also choose labels, the board and its column. The issue goes to the bottom of that column. If you do not want it on a board, choose “No board”.
+- **Formatting the text:** Gitea uses Markdown. While you write the description, a bar above the keyboard adds checkboxes, lists, headings, bold and code, so you do not have to know the characters. You see the finished text when you open the issue.
+- **Closing an issue:** Touch and hold it and choose “Close issue”, or open it and tap the three dots. Its card stays in its column, unless the board is set up in Gitea to move it (from version 29). “Reopen issue” is in the same place afterwards. LGTM does not close pull requests.
+- **Ticking checkboxes:** Tap a checkbox in the text of an issue or an open pull request, for example in Renovate’s overview so that it opens a pull request. Tap again to take the tick away. LGTM cannot change the rest of the text, and also not the title.
 - **Moving cards:** Touch and hold a card, then drag it to where it belongs, also between two others or into another column. A line shows where it will go. If you only see one column, drop the card on the name of another one, then it goes to the top there. If you touch and hold without dragging, a menu opens with “Column”, “Move to top”, “Move up”, “Move down” and “Move to bottom”. In a long column, an exact place only works near the top or bottom, for about ten cards each. Further in, the card stays where it is, and from another column it goes to the top.
 - **Changing labels:** Touch and hold an issue and choose “Labels”, or open it and tap the three dots. You create labels in Gitea. Those that belong to an organization do not appear. On pull requests LGTM does not change labels, because they can start something there, for example a merge.
 
@@ -255,7 +258,7 @@ The permission to merge no longer matches what LGTM needs, perhaps because of an
 <details markdown="1">
 <summary>You cannot change an issue or a board</summary>
 
-Nothing happens when you tap a checkbox, or no menu opens on a card? Then the repository is archived or “Edit issues and boards” is turned off in the settings. Checkboxes also stay as they are if the pull request is already closed or your Gitea is too old.
+Nothing happens when you tap a checkbox, no menu opens on a card, or the plus is missing? Then the repository is archived or “Edit issues and boards” is turned off in the settings. The plus is also missing if issues are turned off for the repository in Gitea. Checkboxes also stay as they are if the pull request is already closed or your Gitea is too old.
 
 This only works from Gitea 28.1 on.
 This Gitea is too old for this.
@@ -278,6 +281,21 @@ It stopped halfway. The cards may now be in a different order.
 
 This label no longer exists.
 : Someone deleted it in Gitea. LGTM loads the labels again.
+
+This board no longer exists.
+: Someone deleted it while you were writing. Nothing was created. Choose another board, your text is still there.
+
+Created, but not complete
+: The issue is in Gitea, so do not create it again. LGTM says what is missing. Labels and boards are only for people who can write to the repository. If only the column is wrong, move the card.
+
+The connection dropped. Your text is still here, please try again.
+: LGTM first checks whether the issue did arrive after all. In rare cases Gitea takes longer than that, then it is there twice.
+
+The first attempt did arrive, as #…. What you have changed since then is still here.
+: The issue exists with your earlier text. Cancel, or tap “Create” again if you want a second one.
+
+It depends on an issue that is still open.
+: Close the other one first. You see in Gitea which one it is.
 {: .says}
 
 </details>

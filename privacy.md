@@ -11,7 +11,9 @@ LGTM loads your pull requests, repos, issues, boards and activity directly from 
 
 To show your activity, LGTM needs a permission that would also let it read the email addresses and settings of your Gitea account. LGTM never loads them.
 
-Your sign-in is stored in the keychain of your iPhone, your settings in the app. The sign-in for merging can only be read after Touch ID or Face ID. The other one can only read at first. If you tick a checkbox, move a card or change a label and allow it in Gitea, it can also change issues and pull requests from then on, without Touch ID or Face ID, but not merge. You can take that back in the settings. Signing out removes the sign-in from your iPhone.
+Your sign-in is stored in the keychain of your iPhone, your settings in the app. The sign-in for merging can only be read after Touch ID or Face ID. The other one can only read at first. If you create or close an issue, tick a checkbox, move a card or change a label and allow it in Gitea, it can also change issues and pull requests from then on, without Touch ID or Face ID, but not merge. You can take that back in the settings. Signing out removes the sign-in from your iPhone.
+
+An issue that you are writing is stored in the app until you create or discard it, so that nothing is lost. Signing out deletes it as well.
 
 ## Notifications {#notifications}
 
