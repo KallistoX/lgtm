@@ -88,7 +88,7 @@ Boards, die einer Person oder einer Organisation gehören, erscheinen nicht.
 ## Issues und Boards bearbeiten {#editing}
 
 - **Kästchen anhaken:** Tippe im Text eines Issues oder eines offenen Pull Requests auf ein Kästchen, zum Beispiel in der Übersicht von Renovate, damit daraus ein Pull Request wird. Noch ein Tipp nimmt den Haken wieder weg. Den übrigen Text kann LGTM nicht ändern.
-- **Karten verschieben:** Halte eine Karte gedrückt und zieh sie in eine andere Spalte. Unter der letzten Karte landet sie ganz unten, sonst ganz oben. Siehst du nur eine Spalte, lass die Karte auf dem Namen einer anderen los. Hältst du sie nur gedrückt, öffnet sich ein Menü mit „Spalte“, „Ganz nach oben“ und „Ganz nach unten“. Zwischen zwei andere legen kann LGTM eine Karte noch nicht.
+- **Karten verschieben:** Halte eine Karte gedrückt und zieh sie an ihren Platz, auch zwischen zwei andere oder in eine andere Spalte. Eine Linie zeigt, wo sie landet. Siehst du nur eine Spalte, lass die Karte auf dem Namen einer anderen los, dann kommt sie dort ganz nach oben. Hältst du sie nur gedrückt, öffnet sich ein Menü mit „Spalte“, „Ganz nach oben“, „Eins höher“, „Eins tiefer“ und „Ganz nach unten“. In einer langen Spalte geht ein genauer Platz nur nahe am Anfang oder am Ende, für jeweils etwa zehn Karten. Weiter innen bleibt die Karte liegen, und aus einer anderen Spalte kommt sie ganz nach oben.
 - **Labels ändern:** Halte ein Issue gedrückt und wähle „Labels“, oder öffne es und tippe auf die drei Punkte. Labels legst du in Gitea an. Die einer Organisation erscheinen nicht. An Pull Requests ändert LGTM keine Labels, denn dort können sie etwas auslösen, zum Beispiel einen Merge.
 
 Beim ersten Mal fragt dich Gitea einmal, ob LGTM Issues ändern darf. Danach geht es ohne Nachfrage und ohne Touch ID oder Face ID. Zum Mergen brauchst du sie weiter jedes Mal.
@@ -253,6 +253,9 @@ Dieses Board ist geschlossen.
 
 Das Board hat sich inzwischen geändert. Diese Karte oder ihre Spalte gibt es dort nicht mehr.
 : Jemand hat die Karte vom Board genommen oder die Spalte gelöscht. LGTM lädt das Board neu.
+
+Es ist mittendrin abgebrochen. Die Reihenfolge der Karten kann jetzt anders sein.
+: LGTM konnte nicht alle nötigen Karten verschieben, zum Beispiel weil die Verbindung abbrach. Es lädt das Board neu, danach kannst du die Karte an ihren Platz legen. Keine andere Karte hat ihre Spalte verlassen.
 
 Dieses Label gibt es nicht mehr.
 : Jemand hat es in Gitea gelöscht. LGTM lädt die Labels neu.

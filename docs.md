@@ -88,7 +88,7 @@ Boards that belong to a person or an organization do not appear.
 ## Editing issues and boards {#editing}
 
 - **Ticking checkboxes:** Tap a checkbox in the text of an issue or an open pull request, for example in Renovate’s overview so that it opens a pull request. Tap again to take the tick away. LGTM cannot change the rest of the text.
-- **Moving cards:** Touch and hold a card, then drag it to another column. Below the last card it goes to the bottom, otherwise to the top. If you only see one column, drop the card on the name of another one. If you touch and hold without dragging, a menu opens with “Column”, “Move to top” and “Move to bottom”. LGTM cannot put a card between two others yet.
+- **Moving cards:** Touch and hold a card, then drag it to where it belongs, also between two others or into another column. A line shows where it will go. If you only see one column, drop the card on the name of another one, then it goes to the top there. If you touch and hold without dragging, a menu opens with “Column”, “Move to top”, “Move up”, “Move down” and “Move to bottom”. In a long column, an exact place only works near the top or bottom, for about ten cards each. Further in, the card stays where it is, and from another column it goes to the top.
 - **Changing labels:** Touch and hold an issue and choose “Labels”, or open it and tap the three dots. You create labels in Gitea. Those that belong to an organization do not appear. On pull requests LGTM does not change labels, because they can start something there, for example a merge.
 
 The first time, Gitea asks you once whether LGTM may change issues. After that it works without asking and without Touch ID or Face ID. Merging still needs it every time.
@@ -253,6 +253,9 @@ This board is closed.
 
 The board has changed in the meantime. This card or its column is no longer there.
 : Someone took the card off the board or deleted the column. LGTM loads the board again.
+
+It stopped halfway. The cards may now be in a different order.
+: LGTM could not move all the cards it had to, for example because the connection broke off. It loads the board again, then you can put the card in its place. No other card has left its column.
 
 This label no longer exists.
 : Someone deleted it in Gitea. LGTM loads the labels again.
