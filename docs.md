@@ -28,7 +28,7 @@ Otherwise you have a choice:
 
 Gitea comes with ready-made entries for a few programs, and LGTM uses two of them. That is why Gitea’s page does not say “LGTM”:
 
-- **“Gitea App”** appears when you sign in. LGTM can then see who you are and read repositories and issues, nothing else. It appears once more when you tick a checkbox for the first time. After that, LGTM may also change issues.
+- **“Gitea App”** appears when you sign in. LGTM can then see who you are and read repositories and issues, nothing else. It appears once more when you change something in an issue or on a board for the first time. After that, LGTM may also change issues.
 - **“git-credential-oauth”** appears when you merge for the first time or turn on “Merge on this device”. LGTM can then also write to repositories, because Gitea has no permission just for merging. LGTM uses it only to merge, and every time only after Touch ID or Face ID.
 
 It is a beta because these entries were not made for LGTM. If Gitea changes them, this way can stop working.
@@ -83,17 +83,19 @@ In the overview, tap a repository under “Repos”. There you find its board, i
 - **Cards:** Tap one to read the whole text. If it is an open pull request, “Show PR” takes you to the page where you can also merge.
 - **The board symbol in the overview:** At least one open issue of this repository is on a board.
 
-You move cards in Gitea, LGTM cannot do that yet. Boards that belong to a person or an organization do not appear.
+Boards that belong to a person or an organization do not appear.
 
-## Ticking checkboxes {#editing}
+## Editing issues and boards {#editing}
 
-Tap a checkbox in the text of an issue or an open pull request to tick it, for example in Renovate’s overview so that it opens a pull request. Tap again to take the tick away. LGTM cannot change the rest of the text.
+- **Ticking checkboxes:** Tap a checkbox in the text of an issue or an open pull request, for example in Renovate’s overview so that it opens a pull request. Tap again to take the tick away. LGTM cannot change the rest of the text.
+- **Moving cards:** Touch and hold a card, then drag it to another column. Below the last card it goes to the bottom, otherwise to the top. If you only see one column, drop the card on the name of another one. If you touch and hold without dragging, a menu opens with “Column”, “Move to top” and “Move to bottom”. LGTM cannot put a card between two others yet.
+- **Changing labels:** Touch and hold an issue and choose “Labels”, or open it and tap the three dots. You create labels in Gitea. Those that belong to an organization do not appear. On pull requests LGTM does not change labels, because they can start something there, for example a merge.
 
 The first time, Gitea asks you once whether LGTM may change issues. After that it works without asking and without Touch ID or Face ID. Merging still needs it every time.
 
 If you do not want this, turn off “Edit issues and boards” in the settings. LGTM then gives the permission back, and Gitea may show its page for that. This applies to all your devices. If you turn it on again, Gitea asks right away.
 
-This needs Gitea 28.1 or later. If you cannot tick a checkbox, look under [If something does not work](#problems).
+This needs Gitea 28.1 or later. If you cannot change something, look under [If something does not work](#problems).
 
 ## Choose what you see {#repos}
 
@@ -232,19 +234,28 @@ The permission to merge no longer matches what LGTM needs, perhaps because of an
 
 </details>
 <details markdown="1">
-<summary>You cannot tick a checkbox</summary>
+<summary>You cannot change an issue or a board</summary>
 
-Nothing happens when you tap? Then the repository is archived, the pull request is already closed, your Gitea is too old, or “Edit issues and boards” is turned off in the settings.
+Nothing happens when you tap a checkbox, or no menu opens on a card? Then the repository is archived or “Edit issues and boards” is turned off in the settings. Checkboxes also stay as they are if the pull request is already closed or your Gitea is too old.
 
 This only works from Gitea 28.1 on.
 This Gitea is too old for this.
-: Only the person who runs the Gitea can update it. Until then, tick it in Gitea.
+: Only the person who runs the Gitea can update it. Until then, change it in Gitea.
 
 You are not allowed to change this.
 : Gitea only lets you change your own issues and pull requests, and those in repositories you can write to.
 
 The text has changed in the meantime. Nothing was overwritten.
 : Someone else was faster. LGTM now shows the new text, tap again.
+
+This board is closed.
+: You can open it again in Gitea, under projects.
+
+The board has changed in the meantime. This card or its column is no longer there.
+: Someone took the card off the board or deleted the column. LGTM loads the board again.
+
+This label no longer exists.
+: Someone deleted it in Gitea. LGTM loads the labels again.
 {: .says}
 
 </details>

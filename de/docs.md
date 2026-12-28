@@ -28,7 +28,7 @@ Sonst hast du die Wahl:
 
 Gitea bringt fertige Einträge für einige Programme mit, und LGTM benutzt zwei davon. Darum steht auf der Seite von Gitea nicht „LGTM“:
 
-- **„Gitea App“** steht dort beim Anmelden. Damit sieht LGTM, wer du bist, und darf Repositories und Issues lesen, mehr nicht. Es steht dort noch einmal, wenn du zum ersten Mal ein Kästchen anhakst. Danach darf LGTM auch Issues ändern.
+- **„Gitea App“** steht dort beim Anmelden. Damit sieht LGTM, wer du bist, und darf Repositories und Issues lesen, mehr nicht. Es steht dort noch einmal, wenn du zum ersten Mal etwas in einem Issue oder auf einem Board änderst. Danach darf LGTM auch Issues ändern.
 - **„git-credential-oauth“** steht dort, wenn du zum ersten Mal mergst oder „Freigeben auf diesem Gerät“ einschaltest. Damit darf LGTM auch in Repositories schreiben, denn ein Recht nur zum Mergen gibt es in Gitea nicht. LGTM benutzt es nur zum Mergen, und jedes Mal erst nach Touch ID oder Face ID.
 
 Beta heißt es, weil die Einträge nicht für LGTM gemacht sind. Ändert Gitea sie, kann dieser Weg ausfallen.
@@ -83,17 +83,19 @@ Tippe in der Übersicht unter „Repos“ auf ein Repository. Dort findest du se
 - **Karten:** Tippe auf eine, um den ganzen Text zu lesen. Ist es ein offener Pull Request, führt „PR ansehen“ zu der Seite, auf der du ihn auch mergen kannst.
 - **Das Board-Zeichen in der Übersicht:** Mindestens ein offenes Issue dieses Repositorys liegt auf einem Board.
 
-Karten verschiebst du in Gitea, das kann LGTM noch nicht. Boards, die einer Person oder einer Organisation gehören, erscheinen nicht.
+Boards, die einer Person oder einer Organisation gehören, erscheinen nicht.
 
-## Kästchen anhaken {#editing}
+## Issues und Boards bearbeiten {#editing}
 
-Tippe im Text eines Issues oder eines offenen Pull Requests auf ein Kästchen, um es anzuhaken, zum Beispiel in der Übersicht von Renovate, damit daraus ein Pull Request wird. Noch ein Tipp nimmt den Haken wieder weg. Den übrigen Text kann LGTM nicht ändern.
+- **Kästchen anhaken:** Tippe im Text eines Issues oder eines offenen Pull Requests auf ein Kästchen, zum Beispiel in der Übersicht von Renovate, damit daraus ein Pull Request wird. Noch ein Tipp nimmt den Haken wieder weg. Den übrigen Text kann LGTM nicht ändern.
+- **Karten verschieben:** Halte eine Karte gedrückt und zieh sie in eine andere Spalte. Unter der letzten Karte landet sie ganz unten, sonst ganz oben. Siehst du nur eine Spalte, lass die Karte auf dem Namen einer anderen los. Hältst du sie nur gedrückt, öffnet sich ein Menü mit „Spalte“, „Ganz nach oben“ und „Ganz nach unten“. Zwischen zwei andere legen kann LGTM eine Karte noch nicht.
+- **Labels ändern:** Halte ein Issue gedrückt und wähle „Labels“, oder öffne es und tippe auf die drei Punkte. Labels legst du in Gitea an. Die einer Organisation erscheinen nicht. An Pull Requests ändert LGTM keine Labels, denn dort können sie etwas auslösen, zum Beispiel einen Merge.
 
 Beim ersten Mal fragt dich Gitea einmal, ob LGTM Issues ändern darf. Danach geht es ohne Nachfrage und ohne Touch ID oder Face ID. Zum Mergen brauchst du sie weiter jedes Mal.
 
 Willst du das nicht, schalte in den Einstellungen „Issues und Boards bearbeiten“ aus. LGTM gibt das Recht dann zurück, dafür zeigt Gitea womöglich noch einmal seine Seite. Das gilt für alle deine Geräte. Schaltest du es wieder ein, fragt Gitea sofort.
 
-Dafür brauchst du Gitea 28.1 oder neuer. Lässt sich ein Kästchen nicht anhaken, sieh unter [Wenn etwas nicht klappt](#problems) nach.
+Dafür brauchst du Gitea 28.1 oder neuer. Lässt sich etwas nicht ändern, sieh unter [Wenn etwas nicht klappt](#problems) nach.
 
 ## Auswählen, was du siehst {#repos}
 
@@ -232,19 +234,28 @@ Die Zustimmung zum Freigeben passt nicht mehr zu dem, was LGTM braucht, vielleic
 
 </details>
 <details markdown="1">
-<summary>Du kannst ein Kästchen nicht anhaken</summary>
+<summary>Du kannst ein Issue oder ein Board nicht ändern</summary>
 
-Beim Tippen passiert nichts? Dann ist das Repository archiviert, der Pull Request schon geschlossen, dein Gitea zu alt oder „Issues und Boards bearbeiten“ in den Einstellungen aus.
+Beim Tippen auf ein Kästchen passiert nichts, oder an einer Karte öffnet sich kein Menü? Dann ist das Repository archiviert oder „Issues und Boards bearbeiten“ in den Einstellungen aus. Kästchen bleiben auch, wie sie sind, wenn der Pull Request schon geschlossen oder dein Gitea zu alt ist.
 
 Das geht erst ab Gitea 28.1.
 Dafür ist dieses Gitea zu alt.
-: Aktualisieren kann es nur, wer das Gitea betreibt. Bis dahin hakst du in Gitea an.
+: Aktualisieren kann es nur, wer das Gitea betreibt. Bis dahin änderst du es in Gitea.
 
 Du darfst das hier nicht ändern.
 : Gitea lässt dich nur eigene Issues und Pull Requests ändern und die in Repositories, in die du schreiben darfst.
 
 Der Text wurde inzwischen geändert. Überschrieben wurde nichts.
 : Jemand anderes war schneller. LGTM zeigt jetzt den neuen Text, tippe noch einmal.
+
+Dieses Board ist geschlossen.
+: In Gitea kannst du es unter Projekte wieder öffnen.
+
+Das Board hat sich inzwischen geändert. Diese Karte oder ihre Spalte gibt es dort nicht mehr.
+: Jemand hat die Karte vom Board genommen oder die Spalte gelöscht. LGTM lädt das Board neu.
+
+Dieses Label gibt es nicht mehr.
+: Jemand hat es in Gitea gelöscht. LGTM lädt die Labels neu.
 {: .says}
 
 </details>
