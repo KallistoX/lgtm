@@ -28,7 +28,7 @@ Otherwise you have a choice:
 
 Gitea comes with ready-made entries for a few programs, and LGTM uses two of them. That is why Gitea’s page does not say “LGTM”:
 
-- **“Gitea App”** appears when you sign in. LGTM can then see who you are and read repositories and issues, nothing else.
+- **“Gitea App”** appears when you sign in. LGTM can then see who you are and read repositories and issues, nothing else. It appears once more when you tick a checkbox for the first time. After that, LGTM may also change issues.
 - **“git-credential-oauth”** appears when you merge for the first time or turn on “Merge on this device”. LGTM can then also write to repositories, because Gitea has no permission just for merging. LGTM uses it only to merge, and every time only after Touch ID or Face ID.
 
 It is a beta because these entries were not made for LGTM. If Gitea changes them, this way can stop working.
@@ -44,7 +44,7 @@ Then your own client IDs are the better choice.
 
 ## Create your own client IDs {#client-ids}
 
-You create two entries in Gitea, one for reading and one for merging. This way, the sign-in that LGTM uses all the time cannot change anything. Do it in the browser on your iPhone, then you can copy the client IDs and paste them into LGTM.
+You create two entries in Gitea, one for reading and one for merging. This way, the sign-in that LGTM uses all the time can never merge. Do it in the browser on your iPhone, then you can copy the client IDs and paste them into LGTM.
 
 1. In Gitea, click your picture at the top right, then **Settings > Applications**.
 
@@ -74,6 +74,16 @@ Client IDs are not secret. You can give them to everyone who wants to use LGTM w
 The first time you merge, Gitea asks you once whether LGTM may do that. After that, Touch ID or Face ID is enough, each time.
 
 If you only want to look at pull requests, turn off “Merge on this device” in the settings.
+
+## Ticking checkboxes {#editing}
+
+Tap a checkbox in the text of an issue or an open pull request to tick it, for example in Renovate’s overview so that it opens a pull request. Tap again to take the tick away. LGTM cannot change the rest of the text.
+
+The first time, Gitea asks you once whether LGTM may change issues. After that it works without asking and without Touch ID or Face ID. Merging still needs it every time.
+
+If you do not want this, turn off “Edit issues and boards” in the settings. LGTM then gives the permission back, and Gitea may show its page for that. This applies to all your devices. If you turn it on again, Gitea asks right away.
+
+This needs Gitea 28.1 or later.
 
 ## Choose what you see {#repos}
 

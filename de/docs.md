@@ -28,7 +28,7 @@ Sonst hast du die Wahl:
 
 Gitea bringt fertige Einträge für einige Programme mit, und LGTM benutzt zwei davon. Darum steht auf der Seite von Gitea nicht „LGTM“:
 
-- **„Gitea App“** steht dort beim Anmelden. Damit sieht LGTM, wer du bist, und darf Repositories und Issues lesen, mehr nicht.
+- **„Gitea App“** steht dort beim Anmelden. Damit sieht LGTM, wer du bist, und darf Repositories und Issues lesen, mehr nicht. Es steht dort noch einmal, wenn du zum ersten Mal ein Kästchen anhakst. Danach darf LGTM auch Issues ändern.
 - **„git-credential-oauth“** steht dort, wenn du zum ersten Mal mergst oder „Freigeben auf diesem Gerät“ einschaltest. Damit darf LGTM auch in Repositories schreiben, denn ein Recht nur zum Mergen gibt es in Gitea nicht. LGTM benutzt es nur zum Mergen, und jedes Mal erst nach Touch ID oder Face ID.
 
 Beta heißt es, weil die Einträge nicht für LGTM gemacht sind. Ändert Gitea sie, kann dieser Weg ausfallen.
@@ -44,7 +44,7 @@ Dann nimm besser eigene Client-IDs.
 
 ## Eigene Client-IDs anlegen {#client-ids}
 
-Du legst in Gitea zwei Einträge an, einen zum Lesen und einen zum Mergen. So kann die Anmeldung, mit der LGTM ständig arbeitet, nichts verändern. Mach das im Browser auf dem iPhone, dann kannst du die Client-IDs kopieren und in LGTM einsetzen.
+Du legst in Gitea zwei Einträge an, einen zum Lesen und einen zum Mergen. So kann die Anmeldung, mit der LGTM ständig arbeitet, niemals mergen. Mach das im Browser auf dem iPhone, dann kannst du die Client-IDs kopieren und in LGTM einsetzen.
 
 1. Klick in Gitea oben rechts auf dein Bild, dann **Einstellungen > Anwendungen**.
 
@@ -74,6 +74,16 @@ Client-IDs sind nicht geheim. Du kannst sie allen geben, die sich an diesem Gite
 Beim ersten Mal fragt dich Gitea einmal, ob LGTM mergen darf. Danach reicht Touch ID oder Face ID, jedes Mal.
 
 Willst du Pull Requests nur ansehen, schalte in den Einstellungen „Freigeben auf diesem Gerät“ aus.
+
+## Kästchen anhaken {#editing}
+
+Tippe im Text eines Issues oder eines offenen Pull Requests auf ein Kästchen, um es anzuhaken, zum Beispiel in der Übersicht von Renovate, damit daraus ein Pull Request wird. Noch ein Tipp nimmt den Haken wieder weg. Den übrigen Text kann LGTM nicht ändern.
+
+Beim ersten Mal fragt dich Gitea einmal, ob LGTM Issues ändern darf. Danach geht es ohne Nachfrage und ohne Touch ID oder Face ID. Zum Mergen brauchst du sie weiter jedes Mal.
+
+Willst du das nicht, schalte in den Einstellungen „Issues und Boards bearbeiten“ aus. LGTM gibt das Recht dann zurück, dafür zeigt Gitea womöglich noch einmal seine Seite. Das gilt für alle deine Geräte. Schaltest du es wieder ein, fragt Gitea sofort.
+
+Dafür brauchst du Gitea 28.1 oder neuer.
 
 ## Auswählen, was du siehst {#repos}
 
