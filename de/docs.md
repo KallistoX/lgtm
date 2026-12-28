@@ -28,7 +28,7 @@ Sonst hast du die Wahl:
 
 Gitea bringt fertige Einträge für einige Programme mit, und LGTM benutzt zwei davon. Darum steht auf der Seite von Gitea nicht „LGTM“:
 
-- **„Gitea App“** steht dort beim Anmelden. Damit sieht LGTM, wer du bist, und darf Repositories und Issues lesen, mehr nicht. Es steht dort noch einmal, wenn du zum ersten Mal etwas in einem Issue oder auf einem Board änderst. Danach darf LGTM auch Issues ändern.
+- **„Gitea App“** steht dort beim Anmelden. Damit sieht LGTM, wer du bist, und darf Repositories, Issues und [deine Aktivitäten](#overview) lesen. Es steht dort noch einmal, wenn du zum ersten Mal etwas in einem Issue oder auf einem Board änderst. Danach darf LGTM auch Issues ändern.
 - **„git-credential-oauth“** steht dort, wenn du zum ersten Mal mergst oder „Freigeben auf diesem Gerät“ einschaltest. Damit darf LGTM auch in Repositories schreiben, denn ein Recht nur zum Mergen gibt es in Gitea nicht. LGTM benutzt es nur zum Mergen, und jedes Mal erst nach Touch ID oder Face ID.
 
 Beta heißt es, weil die Einträge nicht für LGTM gemacht sind. Ändert Gitea sie, kann dieser Weg ausfallen.
@@ -74,6 +74,25 @@ Client-IDs sind nicht geheim. Du kannst sie allen geben, die sich an diesem Gite
 Beim ersten Mal fragt dich Gitea einmal, ob LGTM mergen darf. Danach reicht Touch ID oder Face ID, jedes Mal.
 
 Willst du Pull Requests nur ansehen, schalte in den Einstellungen „Freigeben auf diesem Gerät“ aus.
+
+## Die Übersicht {#overview}
+
+- **Aktivitäten:** was du zuletzt getan hast und was andere in Repositories getan haben, die du in Gitea beobachtest. Ein Tipp auf eine Zeile öffnet, worum es geht.
+- **Repos:** die fünf Repositories, in denen zuletzt etwas passiert ist. Die anderen stehen unter „Alle Repos“.
+- **Deine Aktivität:** ein Kästchen je Tag, bis zu einem Jahr zurück. Je kräftiger die Farbe, desto mehr hast du getan. Tippe auf einen Tag, dann siehst du die Zahl.
+
+Die Zahlen kommen von Gitea. Es zählt einen Merge mehrfach, und es zählt auch, was du in Repositories tust, die du in LGTM ausblendest. Fehlen die Kästchen, sind sie in deinem Gitea ausgeschaltet.
+
+### „In Gitea erlauben“ {#activity}
+
+Steht dieser Knopf in deiner Übersicht? Dann hast du dich angemeldet, bevor LGTM deine Aktivitäten zeigen konnte, und Gitea muss dich einmal fragen.
+
+1. Aktualisiere LGTM zuerst auf allen deinen Geräten. Ein älteres LGTM würde sich sonst abmelden.
+2. Tippe auf einem davon auf „In Gitea erlauben“. Das gilt für alle deine Geräte.
+
+Gitea hat dafür nur ein einziges Recht. Damit könnte LGTM auch die E-Mail-Adressen und Einstellungen deines Kontos lesen. Das tut LGTM nie, und ändern kann es damit nichts.
+
+Mit Gitea 28.0 geht das erst, wenn du den Eintrag [widerrufst](#revoke) und dich neu anmeldest.
 
 ## Boards und Issues {#boards}
 

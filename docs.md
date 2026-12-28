@@ -28,7 +28,7 @@ Otherwise you have a choice:
 
 Gitea comes with ready-made entries for a few programs, and LGTM uses two of them. That is why Gitea’s page does not say “LGTM”:
 
-- **“Gitea App”** appears when you sign in. LGTM can then see who you are and read repositories and issues, nothing else. It appears once more when you change something in an issue or on a board for the first time. After that, LGTM may also change issues.
+- **“Gitea App”** appears when you sign in. LGTM can then see who you are and read repositories, issues and [your activity](#overview). It appears once more when you change something in an issue or on a board for the first time. After that, LGTM may also change issues.
 - **“git-credential-oauth”** appears when you merge for the first time or turn on “Merge on this device”. LGTM can then also write to repositories, because Gitea has no permission just for merging. LGTM uses it only to merge, and every time only after Touch ID or Face ID.
 
 It is a beta because these entries were not made for LGTM. If Gitea changes them, this way can stop working.
@@ -74,6 +74,25 @@ Client IDs are not secret. You can give them to everyone who wants to use LGTM w
 The first time you merge, Gitea asks you once whether LGTM may do that. After that, Touch ID or Face ID is enough, each time.
 
 If you only want to look at pull requests, turn off “Merge on this device” in the settings.
+
+## The overview {#overview}
+
+- **Activity:** what you did last, and what others did in repositories you watch in Gitea. Tap a line to open what it is about.
+- **Repos:** the five repositories in which something happened last. The others are under “All repos”.
+- **Your activity:** one square for each day, for up to a year. The stronger the color, the more you did. Tap a day to see the number.
+
+The numbers come from Gitea. It counts a merge several times, and it also counts what you did in repositories that you hide in LGTM. If the squares are missing, they are turned off on your Gitea.
+
+### “Allow in Gitea” {#activity}
+
+Do you see this button in the overview? Then you signed in before LGTM showed your activity, and Gitea has to ask you once.
+
+1. First update LGTM on all your devices. An older LGTM would sign itself out.
+2. Tap “Allow in Gitea” on one of them. This applies to all your devices.
+
+Gitea has only one permission for this, and it would also let LGTM read the email addresses and settings of your account. LGTM never does that, and it cannot change anything with it.
+
+With Gitea 28.0, this only works after you [revoke](#revoke) the entry and sign in again.
 
 ## Boards and issues {#boards}
 

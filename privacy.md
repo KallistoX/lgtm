@@ -7,7 +7,9 @@ LGTM has no account with us, no ads and no tracking. The person responsible is n
 
 ## The app
 
-LGTM loads your pull requests, repos, issues and boards directly from your own Gitea. Your sign-in never passes through a server of ours. The same goes for their content, except for what a notification contains, and that is encrypted.
+LGTM loads your pull requests, repos, issues, boards and activity directly from your own Gitea. Your sign-in never passes through a server of ours. The same goes for their content, except for what a notification contains, and that is encrypted.
+
+To show your activity, LGTM needs a permission that would also let it read the email addresses and settings of your Gitea account. LGTM never loads them.
 
 Your sign-in is stored in the keychain of your iPhone, your settings in the app. The sign-in for merging can only be read after Touch ID or Face ID. The other one can only read at first. If you tick a checkbox, move a card or change a label and allow it in Gitea, it can also change issues and pull requests from then on, without Touch ID or Face ID, but not merge. You can take that back in the settings. Signing out removes the sign-in from your iPhone.
 
@@ -57,4 +59,4 @@ If you open an issue on GitHub, everyone can read it. If you write us an email, 
 
 You can ask us which data we store about you, and have it corrected or deleted. You can also object to its use or have it restricted, and complain to a data protection authority (Art. 15 to 21 and 77 GDPR). Write to the address in the [imprint](imprint.md). Our server does not know your name. To find your entry, we need details from your iPhone, so deleting it yourself by turning notifications off is easiest.
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026

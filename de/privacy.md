@@ -7,7 +7,9 @@ LGTM hat kein Konto bei uns, keine Werbung und kein Tracking. Wer verantwortlich
 
 ## Die App
 
-LGTM lädt deine Pull Requests, Repos, Issues und Boards direkt von deinem Gitea. Deine Anmeldung läuft nie über einen Server von uns. Ihr Inhalt auch nicht, außer dem, was in einer Mitteilung steht, und das ist verschlüsselt.
+LGTM lädt deine Pull Requests, Repos, Issues, Boards und Aktivitäten direkt von deinem Gitea. Deine Anmeldung läuft nie über einen Server von uns. Ihr Inhalt auch nicht, außer dem, was in einer Mitteilung steht, und das ist verschlüsselt.
+
+Für deine Aktivitäten braucht LGTM ein Recht, mit dem es auch die E-Mail-Adressen und Einstellungen deines Gitea-Kontos lesen könnte. LGTM ruft sie nie ab.
 
 Deine Anmeldung liegt im Schlüsselbund deines iPhones, deine Einstellungen liegen in der App. Die Anmeldung zum Mergen lässt sich nur nach Touch ID oder Face ID lesen. Die andere kann zuerst nur lesen. Hakst du ein Kästchen an, verschiebst eine Karte oder änderst ein Label und erlaubst es in Gitea, kann sie danach auch Issues und Pull Requests ändern, ohne Touch ID oder Face ID, aber nicht mergen. In den Einstellungen nimmst du das zurück. Beim Abmelden wird die Anmeldung vom iPhone gelöscht.
 
@@ -57,4 +59,4 @@ Ein Issue auf GitHub können alle lesen. Schreibst du uns eine Mail, nutzen wir 
 
 Du kannst erfahren, welche Daten wir über dich speichern, und sie berichtigen oder löschen lassen. Du kannst der Nutzung auch widersprechen, sie einschränken lassen und dich bei einer Datenschutzbehörde beschweren (Art. 15 bis 21 und 77 DSGVO). Schreib dafür an die Adresse im [Impressum](imprint.md). Unser Server kennt deinen Namen nicht. Um deinen Eintrag zu finden, brauchen wir Angaben von deinem iPhone. Am einfachsten löschst du ihn selbst, indem du Mitteilungen ausschaltest.
 
-Stand: 27. Dezember 2026
+Stand: 28. Dezember 2026
