@@ -75,6 +75,16 @@ The first time you merge, Gitea asks you once whether LGTM may do that. After th
 
 If you only want to look at pull requests, turn off “Merge on this device” in the settings.
 
+## Boards and issues {#boards}
+
+In the overview, tap a repository under “Repos”. There you find its board, its issues and its open pull requests. To switch to another repository, tap the name at the top.
+
+- **Board:** appears if the repository has an open one. If there are several, tap the name of the board to choose. You create boards in Gitea, where they are called projects.
+- **Cards:** Tap one to read the whole text. If it is an open pull request, “Show PR” takes you to the page where you can also merge.
+- **The board symbol in the overview:** At least one open issue of this repository is on a board.
+
+You move cards in Gitea, LGTM cannot do that yet. Boards that belong to a person or an organization do not appear.
+
 ## Ticking checkboxes {#editing}
 
 Tap a checkbox in the text of an issue or an open pull request to tick it, for example in Renovate’s overview so that it opens a pull request. Tap again to take the tick away. LGTM cannot change the rest of the text.
@@ -83,7 +93,7 @@ The first time, Gitea asks you once whether LGTM may change issues. After that i
 
 If you do not want this, turn off “Edit issues and boards” in the settings. LGTM then gives the permission back, and Gitea may show its page for that. This applies to all your devices. If you turn it on again, Gitea asks right away.
 
-This needs Gitea 28.1 or later.
+This needs Gitea 28.1 or later. If you cannot tick a checkbox, look under [If something does not work](#problems).
 
 ## Choose what you see {#repos}
 
@@ -120,14 +130,20 @@ Notifications are encrypted on their way to your iPhone. On the Lock Screen, eve
 
 The sender looks for news in your Gitea and tells your iPhone. You run it yourself, on a machine with Docker or Podman that can reach your Gitea. It can only read there, and it opens no port.
 
-1. Turn on notifications in LGTM, open **Sender** right there, and tap “Share setup code”.
+1. Turn on notifications in LGTM, under **Settings > Notifications**.
 2. Follow the [guide on GitHub](https://github.com/KallistoX/lgtm-notifier#set-up). It takes you through the access to Gitea and the start. If you use a coding agent, there is also a text you can give it.
-3. Within a minute, a notification tells you that everything is ready.
+3. At the end, the sender shows a QR code. In LGTM, open **Sender** under **Settings > Notifications**, tap “Pair a sender”, and scan it there. The camera app cannot use it.
+4. Leave LGTM open. It takes about a minute until it says “Connected” and a notification tells you that everything is ready.
+
+Only show the QR code to your own iPhone. It works once and for ten minutes. If you cannot scan it, copy the line below it and paste it in the same place.
+
+It also works without a QR code: Tap “Share setup code” and put the code into a [file for the sender](https://github.com/KallistoX/lgtm-notifier#without-a-qr-code).
 
 The buttons under **Sender**:
 
+- **“Pair a sender”:** scans the QR code of your sender and hands over the setup code, encrypted.
 - **“Share setup code”:** The sender needs this code to reach your iPhone. Treat it like a password: Anyone who has it can send notifications to your iPhone and see the names of your repositories.
-- **“Create a new setup code”:** Do this if someone else has seen the code. The old one stops working right away, and your sender needs the new one.
+- **“Create a new setup code”:** Do this if someone else has seen the code. The old one stops working right away, and your sender needs the new one: Pair it again, or replace the code in the file.
 - **“Send a test notification”:** shows whether notifications reach your iPhone, even without a sender.
 
 ## If something does not work {#problems}
@@ -212,6 +228,23 @@ This Gitea does not offer the entry “git-credential-oauth”.
 
 The permission to merge no longer matches what LGTM needs, perhaps because of another app.
 : Another program changed the permissions of the entry. Nothing was merged. Merge again and give your permission in Gitea again.
+{: .says}
+
+</details>
+<details markdown="1">
+<summary>You cannot tick a checkbox</summary>
+
+Nothing happens when you tap? Then the repository is archived, the pull request is already closed, your Gitea is too old, or “Edit issues and boards” is turned off in the settings.
+
+This only works from Gitea 28.1 on.
+This Gitea is too old for this.
+: Only the person who runs the Gitea can update it. Until then, tick it in Gitea.
+
+You are not allowed to change this.
+: Gitea only lets you change your own issues and pull requests, and those in repositories you can write to.
+
+The text has changed in the meantime. Nothing was overwritten.
+: Someone else was faster. LGTM now shows the new text, tap again.
 {: .says}
 
 </details>

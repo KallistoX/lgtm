@@ -75,6 +75,16 @@ Beim ersten Mal fragt dich Gitea einmal, ob LGTM mergen darf. Danach reicht Touc
 
 Willst du Pull Requests nur ansehen, schalte in den Einstellungen „Freigeben auf diesem Gerät“ aus.
 
+## Boards und Issues {#boards}
+
+Tippe in der Übersicht unter „Repos“ auf ein Repository. Dort findest du sein Board, seine Issues und seine offenen Pull Requests. Zu einem anderen Repository wechselst du mit einem Tipp auf den Namen oben.
+
+- **Board:** erscheint, wenn das Repository ein offenes hat. Gibt es mehrere, tippe zum Auswählen auf den Namen des Boards. Boards legst du in Gitea an, dort heißen sie Projekte.
+- **Karten:** Tippe auf eine, um den ganzen Text zu lesen. Ist es ein offener Pull Request, führt „PR ansehen“ zu der Seite, auf der du ihn auch mergen kannst.
+- **Das Board-Zeichen in der Übersicht:** Mindestens ein offenes Issue dieses Repositorys liegt auf einem Board.
+
+Karten verschiebst du in Gitea, das kann LGTM noch nicht. Boards, die einer Person oder einer Organisation gehören, erscheinen nicht.
+
 ## Kästchen anhaken {#editing}
 
 Tippe im Text eines Issues oder eines offenen Pull Requests auf ein Kästchen, um es anzuhaken, zum Beispiel in der Übersicht von Renovate, damit daraus ein Pull Request wird. Noch ein Tipp nimmt den Haken wieder weg. Den übrigen Text kann LGTM nicht ändern.
@@ -83,7 +93,7 @@ Beim ersten Mal fragt dich Gitea einmal, ob LGTM Issues ändern darf. Danach geh
 
 Willst du das nicht, schalte in den Einstellungen „Issues und Boards bearbeiten“ aus. LGTM gibt das Recht dann zurück, dafür zeigt Gitea womöglich noch einmal seine Seite. Das gilt für alle deine Geräte. Schaltest du es wieder ein, fragt Gitea sofort.
 
-Dafür brauchst du Gitea 28.1 oder neuer.
+Dafür brauchst du Gitea 28.1 oder neuer. Lässt sich ein Kästchen nicht anhaken, sieh unter [Wenn etwas nicht klappt](#problems) nach.
 
 ## Auswählen, was du siehst {#repos}
 
@@ -120,14 +130,20 @@ Mitteilungen sind auf dem Weg zu deinem iPhone verschlüsselt. Auf dem Sperrbild
 
 Der Versender schaut in deinem Gitea nach Neuem und gibt deinem iPhone Bescheid. Du betreibst ihn selbst, auf einem Rechner mit Docker oder Podman, der dein Gitea erreicht. Er darf dort nur lesen und öffnet keinen Port.
 
-1. Schalte in LGTM die Mitteilungen ein, öffne gleich dort **Versender** und tippe auf „Einrichtungscode teilen“.
+1. Schalte in LGTM unter **Einstellungen > Mitteilungen** die Mitteilungen ein.
 2. Folge der [Anleitung auf GitHub](https://github.com/KallistoX/lgtm-notifier#set-up), sie ist auf Englisch. Sie führt dich durch den Zugang zu Gitea und den Start. Benutzt du einen Coding-Agenten, findest du dort auch einen Text für ihn.
-3. Innerhalb einer Minute sagt dir eine Mitteilung, dass alles bereit ist.
+3. Am Ende zeigt der Versender einen QR-Code. Öffne in LGTM unter **Einstellungen > Mitteilungen** den Punkt **Versender**, tippe auf „Versender koppeln“ und scanne ihn dort. Mit der Kamera-App geht es nicht.
+4. Lass LGTM offen. Es dauert etwa eine Minute, bis dort „Verbunden“ steht und dir eine Mitteilung sagt, dass alles bereit ist.
+
+Zeig den QR-Code nur deinem eigenen iPhone. Er gilt einmal und zehn Minuten lang. Kannst du ihn nicht scannen, kopiere die Zeile darunter und setze sie an derselben Stelle ein.
+
+Es geht auch ohne QR-Code: Tippe auf „Einrichtungscode teilen“ und lege den Code in eine [Datei für den Versender](https://github.com/KallistoX/lgtm-notifier#without-a-qr-code).
 
 Die Tasten unter **Versender**:
 
+- **„Versender koppeln“:** scannt den QR-Code deines Versenders und übergibt ihm den Einrichtungscode, verschlüsselt.
 - **„Einrichtungscode teilen“:** Diesen Code braucht der Versender, um dein iPhone zu erreichen. Behandle ihn wie ein Passwort: Wer ihn hat, kann deinem iPhone Mitteilungen schicken und die Namen deiner Repositories sehen.
-- **„Neuen Einrichtungscode erzeugen“:** wenn jemand anderes den Code gesehen hat. Der alte gilt dann sofort nicht mehr, und dein Versender braucht den neuen.
+- **„Neuen Einrichtungscode erzeugen“:** wenn jemand anderes den Code gesehen hat. Der alte gilt dann sofort nicht mehr, und dein Versender braucht den neuen: Kopple ihn neu, oder ersetze den Code in der Datei.
 - **„Testnachricht schicken“:** zeigt, ob Mitteilungen auf deinem iPhone ankommen, auch ohne Versender.
 
 ## Wenn etwas nicht klappt {#problems}
@@ -212,6 +228,23 @@ Dieses Gitea kennt den Eintrag „git-credential-oauth“ nicht.
 
 Die Zustimmung zum Freigeben passt nicht mehr zu dem, was LGTM braucht, vielleicht wegen einer anderen App.
 : Ein anderes Programm hat die Rechte des Eintrags geändert. Es wurde nichts gemergt. Merge noch einmal und stimme in Gitea neu zu.
+{: .says}
+
+</details>
+<details markdown="1">
+<summary>Du kannst ein Kästchen nicht anhaken</summary>
+
+Beim Tippen passiert nichts? Dann ist das Repository archiviert, der Pull Request schon geschlossen, dein Gitea zu alt oder „Issues und Boards bearbeiten“ in den Einstellungen aus.
+
+Das geht erst ab Gitea 28.1.
+Dafür ist dieses Gitea zu alt.
+: Aktualisieren kann es nur, wer das Gitea betreibt. Bis dahin hakst du in Gitea an.
+
+Du darfst das hier nicht ändern.
+: Gitea lässt dich nur eigene Issues und Pull Requests ändern und die in Repositories, in die du schreiben darfst.
+
+Der Text wurde inzwischen geändert. Überschrieben wurde nichts.
+: Jemand anderes war schneller. LGTM zeigt jetzt den neuen Text, tippe noch einmal.
 {: .says}
 
 </details>
