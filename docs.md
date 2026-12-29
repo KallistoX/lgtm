@@ -73,6 +73,10 @@ Client IDs are not secret. You can give them to everyone who wants to use LGTM w
 
 The first time you merge, Gitea asks you once whether LGTM may do that. After that, Touch ID or Face ID is enough, each time.
 
+**“Merge anyway”** appears when a check that the branch does not require has failed or is still running. Gitea merges anyway then, and so does LGTM. Which check it is stands next to the button and once more at Touch ID. If a required check is missing or has failed, there is no button. You choose what is required in Gitea, in the settings of the repository under “Branches”. If a branch requires no checks, none of them stops a merge.
+
+LGTM reads the pull request once more before merging. If a check has failed since then or something was added, it does not merge and shows you the new state first.
+
 If you only want to look at pull requests, turn off “Merge on this device” in the settings.
 
 ## The overview {#overview}

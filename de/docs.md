@@ -73,6 +73,10 @@ Client-IDs sind nicht geheim. Du kannst sie allen geben, die sich an diesem Gite
 
 Beim ersten Mal fragt dich Gitea einmal, ob LGTM mergen darf. Danach reicht Touch ID oder Face ID, jedes Mal.
 
+**„Trotzdem mergen“** steht da, wenn ein Check rot ist oder noch läuft, den der Branch nicht verlangt. Gitea mergt dann trotzdem, und LGTM auch. Welcher Check es ist, steht daneben und noch einmal bei Touch ID. Fehlt ein Pflicht-Check oder ist er rot, gibt es keinen Knopf. Was Pflicht ist, legst du in Gitea in den Einstellungen des Repositorys unter „Branches“ fest. Verlangt ein Branch keine Checks, hält auch keiner den Merge auf.
+
+LGTM liest den Pull Request vor dem Merge noch einmal. Ist inzwischen ein Check rot geworden oder etwas dazugekommen, mergt es nicht und zeigt dir erst den neuen Stand.
+
 Willst du Pull Requests nur ansehen, schalte in den Einstellungen „Freigeben auf diesem Gerät“ aus.
 
 ## Die Übersicht {#overview}
