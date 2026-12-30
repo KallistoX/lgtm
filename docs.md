@@ -83,7 +83,7 @@ If you only want to look at pull requests, turn off “Merge on this device” i
 
 ## The overview {#overview}
 
-- **Checks:** Under “After the merge” you see whether everything still works on the main branch of a repository. What failed stays there until it is fixed, what passed disappears after an hour. Tap a line to open it in Gitea. LGTM looks at up to 15 repositories in which something happened in the last three days. Under “Open PRs” are the pull requests whose checks are running.
+- **Checks:** Under “After the merge” you see whether everything still works on the main branch of a repository. What failed stays there until it is fixed, what passed disappears after an hour. Tap a line to see its checks, with their steps and the error message. LGTM looks at up to 15 repositories in which something happened in the last three days. Under “Open PRs” are the pull requests whose checks are running.
 - **Activity:** what you did last, and what others did in repositories you watch in Gitea. Tap a line to open what it is about.
 - **Repos:** the five repositories in which something happened last. The others are under “All repos”.
 - **Your activity:** one square for each day, for up to a year. The stronger the color, the more you did. Tap a day to see the number.

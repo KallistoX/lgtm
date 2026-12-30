@@ -83,7 +83,7 @@ Willst du Pull Requests nur ansehen, schalte in den Einstellungen „Freigeben a
 
 ## Die Übersicht {#overview}
 
-- **Checks:** Unter „Nach dem Merge“ siehst du, ob auf dem Hauptbranch eines Repositorys noch alles funktioniert. Was rot ist, bleibt stehen, bis es behoben ist. Grünes verschwindet nach einer Stunde. Ein Tipp auf eine Zeile öffnet sie in Gitea. LGTM sieht in bis zu 15 Repositories nach, in denen in den letzten drei Tagen etwas passiert ist. Unter „Offene PRs“ stehen die Pull Requests, deren Checks gerade laufen.
+- **Checks:** Unter „Nach dem Merge“ siehst du, ob auf dem Hauptbranch eines Repositorys noch alles funktioniert. Was rot ist, bleibt stehen, bis es behoben ist. Grünes verschwindet nach einer Stunde. Ein Tipp auf eine Zeile zeigt ihre Checks, mit den Schritten und der Fehlermeldung. LGTM sieht in bis zu 15 Repositories nach, in denen in den letzten drei Tagen etwas passiert ist. Unter „Offene PRs“ stehen die Pull Requests, deren Checks gerade laufen.
 - **Aktivitäten:** was du zuletzt getan hast und was andere in Repositories getan haben, die du in Gitea beobachtest. Ein Tipp auf eine Zeile öffnet, worum es geht.
 - **Repos:** die fünf Repositories, in denen zuletzt etwas passiert ist. Die anderen stehen unter „Alle Repos“.
 - **Deine Aktivität:** ein Kästchen je Tag, bis zu einem Jahr zurück. Je kräftiger die Farbe, desto mehr hast du getan. Tippe auf einen Tag, dann siehst du die Zahl.
