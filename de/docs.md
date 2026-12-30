@@ -29,7 +29,7 @@ Sonst hast du die Wahl:
 Gitea bringt fertige Einträge für einige Programme mit, und LGTM benutzt zwei davon. Darum steht auf der Seite von Gitea nicht „LGTM“:
 
 - **„Gitea App“** steht dort beim Anmelden. Damit sieht LGTM, wer du bist, und darf Repositories, Issues und [deine Aktivitäten](#overview) lesen. Es steht dort noch einmal, wenn du zum ersten Mal etwas in einem Issue oder auf einem Board änderst. Danach darf LGTM auch Issues ändern.
-- **„git-credential-oauth“** steht dort, wenn du zum ersten Mal mergst oder „Freigeben auf diesem Gerät“ einschaltest. Damit darf LGTM auch in Repositories schreiben, denn ein Recht nur zum Mergen gibt es in Gitea nicht. LGTM benutzt es nur zum Mergen, und jedes Mal erst nach Touch ID oder Face ID.
+- **„git-credential-oauth“** steht dort, wenn du zum ersten Mal mergst oder „Freigeben auf diesem Gerät“ einschaltest. Damit darf LGTM auch in Repositories schreiben, denn ein Recht nur zum Mergen gibt es in Gitea nicht. LGTM benutzt es nur, um zu mergen und einen Pull Request zu [aktualisieren](#merging), und jedes Mal erst nach Touch ID oder Face ID.
 
 Beta heißt es, weil die Einträge nicht für LGTM gemacht sind. Ändert Gitea sie, kann dieser Weg ausfallen.
 
@@ -76,6 +76,8 @@ Beim ersten Mal fragt dich Gitea einmal, ob LGTM mergen darf. Danach reicht Touc
 **„Trotzdem mergen“** steht da, wenn ein Check rot ist oder noch läuft, den der Branch nicht verlangt. Gitea mergt dann trotzdem, und LGTM auch. Welcher Check es ist, steht daneben und noch einmal bei Touch ID. Fehlt ein Pflicht-Check oder ist er rot, gibt es keinen Knopf. Was Pflicht ist, legst du in Gitea in den Einstellungen des Repositorys unter „Branches“ fest. Verlangt ein Branch keine Checks, hält auch keiner den Merge auf.
 
 LGTM liest den Pull Request vor dem Merge noch einmal. Ist inzwischen ein Check rot geworden oder etwas dazugekommen, mergt es nicht und zeigt dir erst den neuen Stand.
+
+**„Aktualisieren“** steht stattdessen da, wenn ein Branch nur Pull Requests auf dem neuesten Stand annimmt und inzwischen neue Commits bekommen hat. Nach Touch ID oder Face ID holt Gitea diese Commits in den Pull Request, und die Checks laufen neu. Sieh dir den neuen Stand an, dann kannst du mergen. Wer das Repository nicht verwaltet, sieht den Knopf oft erst, wenn Gitea einen Merge abgelehnt hat, denn Gitea zeigt ihm die Regel nicht.
 
 Willst du Pull Requests nur ansehen, schalte in den Einstellungen „Freigeben auf diesem Gerät“ aus.
 
@@ -256,7 +258,16 @@ Dieses Gitea kennt den Eintrag „git-credential-oauth“ nicht.
 : Lesen geht, aber der Eintrag zum Mergen ist abgeschaltet. Melde dich in LGTM ab und [nimm eigene Client-IDs](#client-ids).
 
 Die Zustimmung zum Freigeben passt nicht mehr zu dem, was LGTM braucht, vielleicht wegen einer anderen App.
-: Ein anderes Programm hat die Rechte des Eintrags geändert. Es wurde nichts gemergt. Merge noch einmal und stimme in Gitea neu zu.
+: Ein anderes Programm hat die Rechte des Eintrags geändert. Es wurde nichts geändert. Versuch es noch einmal und stimme in Gitea neu zu.
+
+Nicht auf dem neuesten Stand
+: Dieser Branch nimmt nur Pull Requests an, die alle seine Commits enthalten. Tippe auf [„Aktualisieren“](#merging). Fehlt der Knopf, gibt es neue Änderungen, die du erst ansehen musst, oder „Freigeben auf diesem Gerät“ ist aus.
+
+Du darfst diesen Branch nicht aktualisieren.
+: Das erlaubt Gitea nur denen, die in den Branch des Pull Requests schreiben dürfen. Frag die Person, die ihn geöffnet hat.
+
+Es gibt einen Konflikt mit dem Ziel. Geändert wurde nichts.
+: Konflikte lösen kann LGTM nicht. Löse ihn am Rechner.
 {: .says}
 
 </details>

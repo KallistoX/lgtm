@@ -29,7 +29,7 @@ Otherwise you have a choice:
 Gitea comes with ready-made entries for a few programs, and LGTM uses two of them. That is why Gitea’s page does not say “LGTM”:
 
 - **“Gitea App”** appears when you sign in. LGTM can then see who you are and read repositories, issues and [your activity](#overview). It appears once more when you change something in an issue or on a board for the first time. After that, LGTM may also change issues.
-- **“git-credential-oauth”** appears when you merge for the first time or turn on “Merge on this device”. LGTM can then also write to repositories, because Gitea has no permission just for merging. LGTM uses it only to merge, and every time only after Touch ID or Face ID.
+- **“git-credential-oauth”** appears when you merge for the first time or turn on “Merge on this device”. LGTM can then also write to repositories, because Gitea has no permission just for merging. LGTM uses it only to merge and to [update](#merging) a pull request, and every time only after Touch ID or Face ID.
 
 It is a beta because these entries were not made for LGTM. If Gitea changes them, this way can stop working.
 
@@ -76,6 +76,8 @@ The first time you merge, Gitea asks you once whether LGTM may do that. After th
 **“Merge anyway”** appears when a check that the branch does not require has failed or is still running. Gitea merges anyway then, and so does LGTM. Which check it is stands next to the button and once more at Touch ID. If a required check is missing or has failed, there is no button. You choose what is required in Gitea, in the settings of the repository under “Branches”. If a branch requires no checks, none of them stops a merge.
 
 LGTM reads the pull request once more before merging. If a check has failed since then or something was added, it does not merge and shows you the new state first.
+
+**“Update”** appears instead when a branch only accepts pull requests that are up to date and new commits have been added to it since. After Touch ID or Face ID, Gitea brings those commits into the pull request, and the checks run again. Look at the new state, then you can merge. Someone who does not manage the repository often only sees this button after Gitea has refused to merge once, because Gitea does not show them the rule.
 
 If you only want to look at pull requests, turn off “Merge on this device” in the settings.
 
@@ -256,7 +258,16 @@ This Gitea does not offer the entry “git-credential-oauth”.
 : Reading works, but the entry for merging is turned off. Sign out of LGTM and [use your own client IDs](#client-ids).
 
 The permission to merge no longer matches what LGTM needs, perhaps because of another app.
-: Another program changed the permissions of the entry. Nothing was merged. Merge again and give your permission in Gitea again.
+: Another program changed the permissions of the entry. Nothing was changed. Try again and give your permission in Gitea again.
+
+Not up to date
+: This branch only accepts pull requests that contain all of its commits. Tap [“Update”](#merging). If the button is missing, there are new changes to look at first, or “Merge on this device” is turned off.
+
+You are not allowed to update this branch.
+: Gitea only lets people update it who can write to the branch of the pull request. Ask whoever opened it.
+
+It conflicts with the target branch. Nothing was changed.
+: LGTM cannot resolve conflicts. Resolve it on a computer.
 {: .says}
 
 </details>
