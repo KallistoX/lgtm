@@ -83,6 +83,7 @@ If you only want to look at pull requests, turn off “Merge on this device” i
 
 ## The overview {#overview}
 
+- **Checks:** Under “After the merge” you see whether everything still works on the main branch of a repository. What failed stays there until it is fixed, what passed disappears after an hour. Tap a line to open it in Gitea. LGTM looks at up to 15 repositories in which something happened in the last three days. Under “Open PRs” are the pull requests whose checks are running.
 - **Activity:** what you did last, and what others did in repositories you watch in Gitea. Tap a line to open what it is about.
 - **Repos:** the five repositories in which something happened last. The others are under “All repos”.
 - **Your activity:** one square for each day, for up to a year. The stronger the color, the more you did. Tap a day to see the number.
@@ -176,6 +177,12 @@ The buttons under **Sender**:
 - **“Share setup code”:** The sender needs this code to reach your iPhone. Treat it like a password: Anyone who has it can send notifications to your iPhone and see the names of your repositories.
 - **“Create a new setup code”:** Do this if someone else has seen the code. The old one stops working right away, and your sender needs the new one: Pair it again, or replace the code in the file.
 - **“Send a test notification”:** shows whether notifications reach your iPhone, even without a sender.
+
+**Update the sender:** It does not update on its own. If LGTM says “The sender is out of date. Please update it.”, the sender still decides by older rules, and it can report a pull request as ready too early. This command [updates it](https://github.com/KallistoX/lgtm-notifier#update-move-and-remove):
+
+```bash
+docker compose pull && docker compose up -d
+```
 
 ## If something does not work {#problems}
 

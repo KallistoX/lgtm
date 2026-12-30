@@ -83,6 +83,7 @@ Willst du Pull Requests nur ansehen, schalte in den Einstellungen „Freigeben a
 
 ## Die Übersicht {#overview}
 
+- **Checks:** Unter „Nach dem Merge“ siehst du, ob auf dem Hauptbranch eines Repositorys noch alles funktioniert. Was rot ist, bleibt stehen, bis es behoben ist. Grünes verschwindet nach einer Stunde. Ein Tipp auf eine Zeile öffnet sie in Gitea. LGTM sieht in bis zu 15 Repositories nach, in denen in den letzten drei Tagen etwas passiert ist. Unter „Offene PRs“ stehen die Pull Requests, deren Checks gerade laufen.
 - **Aktivitäten:** was du zuletzt getan hast und was andere in Repositories getan haben, die du in Gitea beobachtest. Ein Tipp auf eine Zeile öffnet, worum es geht.
 - **Repos:** die fünf Repositories, in denen zuletzt etwas passiert ist. Die anderen stehen unter „Alle Repos“.
 - **Deine Aktivität:** ein Kästchen je Tag, bis zu einem Jahr zurück. Je kräftiger die Farbe, desto mehr hast du getan. Tippe auf einen Tag, dann siehst du die Zahl.
@@ -176,6 +177,12 @@ Die Tasten unter **Versender**:
 - **„Einrichtungscode teilen“:** Diesen Code braucht der Versender, um dein iPhone zu erreichen. Behandle ihn wie ein Passwort: Wer ihn hat, kann deinem iPhone Mitteilungen schicken und die Namen deiner Repositories sehen.
 - **„Neuen Einrichtungscode erzeugen“:** wenn jemand anderes den Code gesehen hat. Der alte gilt dann sofort nicht mehr, und dein Versender braucht den neuen: Kopple ihn neu, oder ersetze den Code in der Datei.
 - **„Testnachricht schicken“:** zeigt, ob Mitteilungen auf deinem iPhone ankommen, auch ohne Versender.
+
+**Den Versender aktualisieren:** Er aktualisiert sich nicht von selbst. Sagt LGTM „Der Versender ist veraltet. Bitte aktualisiere ihn.“, entscheidet er noch nach älteren Regeln und kann einen Pull Request zu früh als bereit melden. Dieser Befehl [aktualisiert ihn](https://github.com/KallistoX/lgtm-notifier#update-move-and-remove):
+
+```bash
+docker compose pull && docker compose up -d
+```
 
 ## Wenn etwas nicht klappt {#problems}
 
