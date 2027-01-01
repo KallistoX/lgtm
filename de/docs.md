@@ -111,6 +111,15 @@ Tippe in der Übersicht unter „Repos“ auf ein Repository. Dort findest du se
 
 Boards, die einer Person oder einer Organisation gehören, erscheinen nicht.
 
+### Verknüpfungen und Kommentare {#links}
+
+Unter dem Text eines Issues oder Pull Requests steht, was dazugehört:
+
+- **„Verknüpft“:** die Issues und Pull Requests, die Titel oder Text nennen, und die, die selbst hierher verweisen. Schließt ein Pull Request das Issue beim Mergen, steht „Schließt dieses Issue“ dabei.
+- **„Kommentare“:** der älteste zuerst. Bei Pull Requests stehen dazwischen die Reviews, zum Beispiel „Genehmigt“ oder „Änderungen verlangt“. Anmerkungen zu einzelnen Zeilen im Code öffnen sich in Gitea.
+
+Nennt ein Text ein Issue oder einen Pull Request, zum Beispiel mit #12, tippe darauf, um ihn in LGTM zu lesen. Alle anderen Links öffnen den Browser.
+
 ## Issues und Boards bearbeiten {#editing}
 
 - **Issue anlegen:** Öffne das Repository und tippe auf das Plus. Nur der Titel muss sein. Labels, Board und Spalte kannst du gleich mit auswählen. Das Issue kommt in dieser Spalte ganz nach unten. Soll es auf kein Board, wähle „Keins“.

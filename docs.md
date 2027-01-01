@@ -111,6 +111,15 @@ In the overview, tap a repository under “Repos”. There you find its board, i
 
 Boards that belong to a person or an organization do not appear.
 
+### Links and comments {#links}
+
+Below the text of an issue or a pull request you see what belongs to it:
+
+- **“Linked”:** the issues and pull requests that the title or the text mentions, and those that mention this one. If merging a pull request closes the issue, it says “Closes this issue”.
+- **“Comments”:** the oldest first. On pull requests, reviews appear in between, for example “Approved” or “Changes requested”. Comments on single lines of code open in Gitea.
+
+If a text mentions an issue or a pull request, for example with #12, tap it to read it in LGTM. All other links open the browser.
+
 ## Editing issues and boards {#editing}
 
 - **Creating an issue:** Open the repository and tap the plus. Only the title is required. You can also choose labels, the board and its column. The issue goes to the bottom of that column. If you do not want it on a board, choose “No board”.
