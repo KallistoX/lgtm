@@ -11,9 +11,9 @@ LGTM lädt deine Pull Requests, Repos, Issues, Boards und Aktivitäten direkt vo
 
 Für deine Aktivitäten braucht LGTM ein Recht, mit dem es auch die E-Mail-Adressen und Einstellungen deines Gitea-Kontos lesen könnte. LGTM ruft sie nie ab.
 
-Deine Anmeldung liegt im Schlüsselbund deines iPhones, deine Einstellungen liegen in der App. Die Anmeldung zum Mergen lässt sich nur nach Touch ID oder Face ID lesen. Die andere kann zuerst nur lesen. Legst du ein Issue an, änderst oder schließt eins, schreibst einen Kommentar, hakst ein Kästchen an, verschiebst eine Karte oder änderst ein Label und erlaubst es in Gitea, kann sie danach auch Issues und Pull Requests ändern, ohne Touch ID oder Face ID, aber nicht mergen. In den Einstellungen nimmst du das zurück. Beim Abmelden wird die Anmeldung vom iPhone gelöscht.
+Deine Anmeldung liegt im Schlüsselbund deines iPhones, deine Einstellungen liegen in der App. Die Anmeldung zum Mergen lässt sich nur nach Touch ID oder Face ID lesen. Die andere kann zuerst nur lesen. Legst du ein Issue an, änderst oder schließt eins, schreibst einen Kommentar, hakst ein Kästchen an, verschiebst eine Karte oder änderst ein Label und erlaubst es in Gitea, kann sie danach auch Issues und Pull Requests ändern, ohne Touch ID oder Face ID, aber nicht mergen. In den Einstellungen nimmst du das zurück. Beim Abmelden wird die Anmeldung vom iPhone gelöscht. Was du für Repos, Labels und Mitteilungen gewählt hast, bleibt dort, bis du die App löschst. So findest du es wieder, wenn du zurückkommst. Ein anderes Konto sieht es nicht.
 
-Ein Issue, an dem du gerade schreibst, liegt in der App, bis du es anlegst, sicherst oder verwirfst. So geht nichts verloren. Auch das wird beim Abmelden gelöscht.
+Was du an einem Issue oder Kommentar gerade schreibst, liegt in der App, bis du es anlegst, sicherst, sendest oder verwirfst. So geht nichts verloren. Auch das wird beim Abmelden gelöscht.
 
 ## Mitteilungen {#notifications}
 

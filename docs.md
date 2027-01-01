@@ -79,6 +79,8 @@ LGTM reads the pull request once more before merging. If a check has failed sinc
 
 **“Update”** appears instead when a branch only accepts pull requests that are up to date and new commits have been added to it since. After Touch ID or Face ID, Gitea brings those commits into the pull request, and the checks run again. Look at the new state, then you can merge. Someone who does not manage the repository often only sees this button after Gitea has refused to merge once, because Gitea does not show them the rule.
 
+**“Restart”** appears at a check that has failed, as soon as nothing in its run is still running. After Touch ID or Face ID, Gitea starts all failed jobs of that run again, with the same commit as before. What has passed stays as it is. There is no button at canceled checks and at checks of other services. Gitea decides whether you may restart checks: You need permission to change the Actions of the repository.
+
 If you only want to look at pull requests, turn off “Merge on this device” in the settings.
 
 ## The overview {#overview}
@@ -284,6 +286,12 @@ Not up to date
 
 You are not allowed to update this branch.
 : Gitea only lets people update it who can write to the branch of the pull request. Ask whoever opened it.
+
+You are not allowed to restart checks here.
+: Gitea only lets people do this who can change the Actions of the repository. Being allowed to merge is not enough. Ask whoever manages the repository.
+
+This check belongs to the default branch. LGTM does not restart it.
+: The commit is on the default branch too, and the check comes from there. Restart it in Gitea if you want to.
 
 It conflicts with the target branch. Nothing was changed.
 : LGTM cannot resolve conflicts. Resolve it on a computer.

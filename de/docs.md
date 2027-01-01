@@ -79,6 +79,8 @@ LGTM liest den Pull Request vor dem Merge noch einmal. Ist inzwischen ein Check 
 
 **„Aktualisieren“** steht stattdessen da, wenn ein Branch nur Pull Requests auf dem neuesten Stand annimmt und inzwischen neue Commits bekommen hat. Nach Touch ID oder Face ID holt Gitea diese Commits in den Pull Request, und die Checks laufen neu. Sieh dir den neuen Stand an, dann kannst du mergen. Wer das Repository nicht verwaltet, sieht den Knopf oft erst, wenn Gitea einen Merge abgelehnt hat, denn Gitea zeigt ihm die Regel nicht.
 
+**„Neu starten“** steht an einem Check, der gescheitert ist, sobald in seinem Lauf nichts mehr läuft. Nach Touch ID oder Face ID startet Gitea alle gescheiterten Jobs dieses Laufs neu, mit demselben Commit wie vorher. Was grün war, bleibt grün. An abgebrochenen Checks und an Checks anderer Dienste gibt es den Knopf nicht. Ob du neu starten darfst, entscheidet Gitea: Du brauchst dafür das Recht, die Actions des Repositorys zu ändern.
+
 Willst du Pull Requests nur ansehen, schalte in den Einstellungen „Freigeben auf diesem Gerät“ aus.
 
 ## Die Übersicht {#overview}
@@ -284,6 +286,12 @@ Nicht auf dem neuesten Stand
 
 Du darfst diesen Branch nicht aktualisieren.
 : Das erlaubt Gitea nur denen, die in den Branch des Pull Requests schreiben dürfen. Frag die Person, die ihn geöffnet hat.
+
+Du darfst Checks hier nicht neu starten.
+: Das erlaubt Gitea nur denen, die die Actions des Repositorys ändern dürfen. Mergen zu dürfen reicht dafür nicht. Frag die Person, die das Repository verwaltet.
+
+Dieser Check gehört zum Hauptbranch. LGTM startet ihn nicht neu.
+: Der Commit liegt auch auf dem Hauptbranch, und der Check kommt von dort. Starte ihn in Gitea neu, wenn du das willst.
 
 Es gibt einen Konflikt mit dem Ziel. Geändert wurde nichts.
 : Konflikte lösen kann LGTM nicht. Löse ihn am Rechner.
