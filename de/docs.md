@@ -128,9 +128,12 @@ Nennt ein Text ein Issue oder einen Pull Request, zum Beispiel mit #12, tippe da
 - **Issue schließen:** Wisch es in der Liste nach links. Oder halte es gedrückt und wähle „Issue schließen“, oder öffne es und tippe auf die drei Punkte. Seine Karte bleibt in ihrer Spalte, außer das Board ist in Gitea so eingestellt, dass es sie verschiebt (ab Version 29). An derselben Stelle steht danach „Wieder öffnen“. Pull Requests schließt LGTM nicht.
 - **Kästchen anhaken:** Tippe im Text eines Issues oder eines offenen Pull Requests auf ein Kästchen, zum Beispiel in der Übersicht von Renovate, damit daraus ein Pull Request wird. Noch ein Tipp nimmt den Haken wieder weg.
 - **Karten verschieben:** Halte eine Karte gedrückt und zieh sie an ihren Platz, auch zwischen zwei andere oder in eine andere Spalte. Eine Linie zeigt, wo sie landet. Siehst du nur eine Spalte, lass die Karte auf dem Namen einer anderen los, dann kommt sie dort ganz nach oben. Hältst du sie nur gedrückt, öffnet sich ein Menü mit „Spalte“, „Ganz nach oben“, „Eins höher“, „Eins tiefer“ und „Ganz nach unten“. In einer langen Spalte geht ein genauer Platz nur nahe am Anfang oder am Ende, für jeweils etwa zehn Karten. Weiter innen bleibt die Karte liegen, und aus einer anderen Spalte kommt sie ganz nach oben.
+- **Kommentieren:** Tippe unter den Kommentaren eines Issues oder Pull Requests auf „Kommentieren“. Was du geschrieben hast, bleibt auf deinem iPhone, bis du es sendest oder verwirfst. Ändern oder löschen kann LGTM Kommentare nicht.
 - **Labels ändern:** Halte ein Issue gedrückt und wähle „Labels“, oder öffne es und tippe auf die drei Punkte. Labels legst du in Gitea an. Die einer Organisation erscheinen nicht. An Pull Requests ändert LGTM keine Labels, denn dort können sie etwas auslösen, zum Beispiel einen Merge.
 
 Beim ersten Mal fragt dich Gitea einmal, ob LGTM Issues ändern darf. Danach geht es ohne Nachfrage und ohne Touch ID oder Face ID. Zum Mergen brauchst du sie weiter jedes Mal.
+
+Lösen Kommentare bei dir etwas aus, zum Beispiel einen Bot? Dann schalte in den Einstellungen „Kommentare mit … senden“ ein. Dort steht Touch ID oder Face ID, je nach iPhone. LGTM fragt dann vor jedem Kommentar danach, und auch beim Ausschalten. Das gilt nur für dieses iPhone.
 
 Willst du das nicht, schalte in den Einstellungen „Issues und Boards bearbeiten“ aus. LGTM gibt das Recht dann zurück, dafür zeigt Gitea womöglich noch einmal seine Seite. Das gilt für alle deine Geräte. Schaltest du es wieder ein, fragt Gitea sofort.
 
@@ -290,7 +293,7 @@ Es gibt einen Konflikt mit dem Ziel. Geändert wurde nichts.
 <details markdown="1">
 <summary>Du kannst ein Issue oder ein Board nicht ändern</summary>
 
-Beim Tippen auf ein Kästchen passiert nichts, an einer Karte öffnet sich kein Menü, oder das Plus fehlt? Dann ist das Repository archiviert oder „Issues und Boards bearbeiten“ in den Einstellungen aus. Das Plus fehlt auch, wenn Issues für das Repository in Gitea ausgeschaltet sind. Kästchen bleiben auch, wie sie sind, wenn der Pull Request schon geschlossen oder dein Gitea zu alt ist.
+Beim Tippen auf ein Kästchen passiert nichts, an einer Karte öffnet sich kein Menü, oder das Plus oder „Kommentieren“ fehlt? Dann ist das Repository archiviert oder „Issues und Boards bearbeiten“ in den Einstellungen aus. Das Plus fehlt auch, wenn Issues für das Repository in Gitea ausgeschaltet sind. Kästchen bleiben auch, wie sie sind, wenn der Pull Request schon geschlossen oder dein Gitea zu alt ist.
 
 Das geht erst ab Gitea 28.1.
 Dafür ist dieses Gitea zu alt.
@@ -321,10 +324,16 @@ Angelegt, aber nicht vollständig
 : Das Issue ist in Gitea, leg es also nicht noch einmal an. LGTM sagt, was fehlt. Labels und Boards gibt es nur für Leute, die in das Repository schreiben dürfen. Stimmt nur die Spalte nicht, verschieb die Karte.
 
 Die Verbindung ist abgebrochen. Dein Text ist noch da, versuch es bitte noch einmal.
-: LGTM sieht zuerst nach, ob das Issue doch angekommen ist. Selten braucht Gitea länger als das, dann gibt es das Issue zweimal.
+: LGTM sieht zuerst nach, ob das Issue oder der Kommentar doch angekommen ist. Selten braucht Gitea länger als das, dann steht es doppelt da.
 
 Der erste Versuch kam doch an, als #…. Was du seitdem geändert hast, steht noch hier.
 : Das Issue gibt es mit deinem früheren Text. Brich ab, oder tippe noch einmal auf „Anlegen“, wenn du ein zweites willst.
+
+Der erste Versuch ist doch angekommen. Was du seitdem geändert hast, ist noch da.
+: Der Kommentar steht mit deinem früheren Text in Gitea. Brich ab, oder tippe noch einmal auf „Senden“, wenn du einen zweiten willst.
+
+Diese Diskussion ist gesperrt.
+: Jemand hat sie in Gitea gesperrt. Kommentieren können dort nur noch Leute, die in das Repository schreiben dürfen. Dein Text ist noch da.
 
 Es hängt von einem Issue ab, das noch offen ist.
 : Schließ zuerst das andere. Welches das ist, siehst du in Gitea.

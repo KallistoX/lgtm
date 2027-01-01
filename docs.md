@@ -128,9 +128,12 @@ If a text mentions an issue or a pull request, for example with #12, tap it to r
 - **Closing an issue:** Swipe it to the left in the list. Or touch and hold it and choose “Close issue”, or open it and tap the three dots. Its card stays in its column, unless the board is set up in Gitea to move it (from version 29). “Reopen issue” is in the same place afterwards. LGTM does not close pull requests.
 - **Ticking checkboxes:** Tap a checkbox in the text of an issue or an open pull request, for example in Renovate’s overview so that it opens a pull request. Tap again to take the tick away.
 - **Moving cards:** Touch and hold a card, then drag it to where it belongs, also between two others or into another column. A line shows where it will go. If you only see one column, drop the card on the name of another one, then it goes to the top there. If you touch and hold without dragging, a menu opens with “Column”, “Move to top”, “Move up”, “Move down” and “Move to bottom”. In a long column, an exact place only works near the top or bottom, for about ten cards each. Further in, the card stays where it is, and from another column it goes to the top.
+- **Commenting:** Tap “Comment” below the comments of an issue or a pull request. What you have written stays on your iPhone until you send or discard it. LGTM cannot change or delete comments.
 - **Changing labels:** Touch and hold an issue and choose “Labels”, or open it and tap the three dots. You create labels in Gitea. Those that belong to an organization do not appear. On pull requests LGTM does not change labels, because they can start something there, for example a merge.
 
 The first time, Gitea asks you once whether LGTM may change issues. After that it works without asking and without Touch ID or Face ID. Merging still needs it every time.
+
+Do comments start something at your place, for example a bot? Then turn on “Send comments with …” in the settings. It names Touch ID or Face ID, whichever your iPhone has. LGTM then asks before each comment, and also when you turn it off again. This applies only to this iPhone.
 
 If you do not want this, turn off “Edit issues and boards” in the settings. LGTM then gives the permission back, and Gitea may show its page for that. This applies to all your devices. If you turn it on again, Gitea asks right away.
 
@@ -290,7 +293,7 @@ It conflicts with the target branch. Nothing was changed.
 <details markdown="1">
 <summary>You cannot change an issue or a board</summary>
 
-Nothing happens when you tap a checkbox, no menu opens on a card, or the plus is missing? Then the repository is archived or “Edit issues and boards” is turned off in the settings. The plus is also missing if issues are turned off for the repository in Gitea. Checkboxes also stay as they are if the pull request is already closed or your Gitea is too old.
+Nothing happens when you tap a checkbox, no menu opens on a card, or the plus or “Comment” is missing? Then the repository is archived or “Edit issues and boards” is turned off in the settings. The plus is also missing if issues are turned off for the repository in Gitea. Checkboxes also stay as they are if the pull request is already closed or your Gitea is too old.
 
 This only works from Gitea 28.1 on.
 This Gitea is too old for this.
@@ -321,10 +324,16 @@ Created, but not complete
 : The issue is in Gitea, so do not create it again. LGTM says what is missing. Labels and boards are only for people who can write to the repository. If only the column is wrong, move the card.
 
 The connection dropped. Your text is still here, please try again.
-: LGTM first checks whether the issue did arrive after all. In rare cases Gitea takes longer than that, then it is there twice.
+: LGTM first checks whether the issue or the comment did arrive after all. In rare cases Gitea takes longer than that, then it is there twice.
 
 The first attempt did arrive, as #…. What you have changed since then is still here.
 : The issue exists with your earlier text. Cancel, or tap “Create” again if you want a second one.
+
+The first attempt did arrive. What you have changed since then is still here.
+: The comment is in Gitea with your earlier text. Cancel, or tap “Send” again if you want a second one.
+
+This discussion is locked.
+: Someone locked it in Gitea. Only people who can write to the repository can still comment. Your text is still there.
 
 It depends on an issue that is still open.
 : Close the other one first. You see in Gitea which one it is.
